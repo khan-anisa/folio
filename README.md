@@ -1,10 +1,8 @@
 # Anisa Khan — Portfolio
 
-A responsive single-page portfolio for case studies, art, academic work, and research. Built with plain HTML, CSS, and JavaScript; no build step is required.
+The landing page recreates the supplied dark reference: a left-aligned “Who” introduction, portrait, bio, Explore button, and a large skull artwork on the right.
 
 ## Preview locally
-
-Open `index.html` in a browser, or serve this folder with any static file server. For example:
 
 ```bash
 python3 -m http.server 8000
@@ -12,12 +10,6 @@ python3 -m http.server 8000
 
 Then visit http://localhost:8000.
 
-## Personalize before publishing
+## Images
 
-- Replace `hello@example.com` with your preferred contact email in `index.html`.
-- Update the intro, about copy, project titles, descriptions, and note cards with your own work and writing.
-- Replace the CSS-made project illustrations with images when you're ready; keep meaningful alt text for each image.
-- Update the page title and description in the document head if needed.
-- Add social links or project URLs where the example mail links are used.
-
-The site uses Google Fonts (DM Sans, DM Mono, and Playfair Display); system fallbacks are included.
+The page uses the supplied portrait from the repository owner's GitHub profile and the skull artwork at `https://www.anisakhan.com/v2/skull.webp`. Add the supplied image files to `assets/` and update the `src` values if you want the files hosted locally.
