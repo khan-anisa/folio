@@ -1,0 +1,215 @@
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  color: #333;
+  background: #f7f7f6;
+  font-family: "Manrope", "DM Sans", Arial, sans-serif;
+  font-weight: 300;
+}
+
+a { color: inherit; }
+
+.site-header {
+  height: 60px;
+  display: flex;
+  align-items: center;
+  padding: 0 2.7%;
+  background: rgba(255, 255, 255, .96);
+}
+
+.main-nav {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.main-nav a {
+  color: #555;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.main-nav a:hover,
+.main-nav a:focus-visible { text-decoration: underline; text-underline-offset: 4px; }
+
+.intro {
+  min-height: 598px;
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  overflow: hidden;
+  background-color: #f6f6f5;
+  background-image:
+    radial-gradient(ellipse at 12% 18%, rgba(205, 207, 208, .36), transparent 35%),
+    radial-gradient(ellipse at 72% 21%, rgba(213, 214, 215, .42), transparent 39%),
+    radial-gradient(ellipse at 39% 68%, rgba(219, 220, 220, .45), transparent 34%),
+    radial-gradient(ellipse at 91% 76%, rgba(206, 208, 209, .34), transparent 35%),
+    linear-gradient(180deg, #f8f8f7, #fff 62%, #f5f5f4);
+}
+
+.intro-copy {
+  width: min(760px, calc(100% - 40px));
+  padding-top: 89px;
+  text-align: center;
+}
+
+.intro h1 {
+  margin: 0 0 35px;
+  font-size: clamp(42px, 5vw, 60px);
+  font-weight: 300;
+  letter-spacing: -2.5px;
+}
+
+.intro-copy > p {
+  margin: 0 auto;
+  max-width: 760px;
+  color: #929292;
+  font-family: "DM Sans", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+.personal-site {
+  display: inline-block;
+  margin: 24px 0 0 67%;
+  padding: 3px 7px;
+  border: 1px solid #999;
+  border-radius: 5px;
+  color: #777;
+  font-size: 9px;
+  text-decoration: none;
+}
+
+.social-icons {
+  height: 24px;
+  margin-top: 43px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+  color: #292929;
+}
+
+.social-icons > span:first-child {
+  font-family: Arial, sans-serif;
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+
+.instagram-icon {
+  position: relative;
+  width: 15px;
+  height: 15px;
+  border: 1.8px solid currentColor;
+  border-radius: 4px;
+}
+
+.instagram-icon::before {
+  position: absolute;
+  content: "";
+  width: 5px;
+  height: 5px;
+  border: 1.5px solid currentColor;
+  border-radius: 50%;
+  left: 3.2px;
+  top: 3.2px;
+}
+
+.instagram-icon::after {
+  position: absolute;
+  content: "";
+  width: 2px;
+  height: 2px;
+  top: 2px;
+  right: 2px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.mail-icon { width: 17px; height: 14px; display: block; }
+.mail-icon svg { width: 100%; height: 100%; fill: currentColor; }
+
+.down-arrow {
+  position: absolute;
+  bottom: 17px;
+  left: calc(50% - 14px);
+  width: 29px;
+  height: 29px;
+  border-right: 1px solid #333;
+  border-bottom: 1px solid #333;
+  transform: rotate(45deg) scale(.55);
+}
+
+.work-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2px;
+  background: #fff;
+}
+
+.work-item {
+  margin: 0;
+  aspect-ratio: 1.27 / 1;
+  overflow: hidden;
+  background: #e5e5e5;
+}
+
+.work-item img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.site-footer {
+  position: relative;
+  min-height: 130px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f5f5f4;
+  background-image:
+    radial-gradient(ellipse at 16% 16%, rgba(203, 205, 206, .38), transparent 37%),
+    radial-gradient(ellipse at 76% 74%, rgba(207, 209, 210, .4), transparent 39%),
+    linear-gradient(145deg, #f6f6f5, #fff 52%, #f1f1f0);
+}
+
+.site-footer p {
+  margin: 0;
+  color: #555;
+  font-size: 11px;
+}
+
+.back-to-top {
+  position: absolute;
+  right: 3.2%;
+  color: #82bf69;
+  font-family: Arial, sans-serif;
+  font-size: 27px;
+  text-decoration: none;
+}
+
+@media (max-width: 700px) {
+  .site-header { height: 56px; padding: 0 20px; }
+  .main-nav { gap: 20px; }
+  .intro { min-height: 520px; }
+  .intro-copy { padding-top: 80px; }
+  .intro h1 { margin-bottom: 25px; letter-spacing: -1.5px; }
+  .intro-copy > p { font-size: 14px; }
+  .personal-site { margin: 20px 0 0 45%; }
+  .social-icons { margin-top: 36px; }
+  .work-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .work-item { aspect-ratio: 1 / 1; }
+  .site-footer { min-height: 100px; }
+  .site-footer p { font-size: 10px; }
+}
+
+@media (max-width: 420px) {
+  .work-grid { grid-template-columns: 1fr; }
+  .work-item { aspect-ratio: 1.27 / 1; }
+}
