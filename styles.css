@@ -78,22 +78,19 @@ body {
 
 .portfolio-links { margin-bottom: 23px; }
 .portfolio-links .work-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
+  display: inline;
   margin-left: 5px;
-  padding: 5px 9px;
-  border: 1px solid var(--mint);
-  border-radius: 2px;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
   color: var(--text);
-  text-decoration: none;
-  transition: background-color .18s ease, color .18s ease;
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 .portfolio-links .work-link:hover,
 .portfolio-links .work-link:focus-visible {
-  background: var(--mint);
-  color: #000;
+  color: var(--mint);
 }
 
 .explore {
@@ -117,10 +114,12 @@ body {
 .skull-column {
   position: absolute;
   z-index: 1;
-  right: 10.5%;
-  top: clamp(180px, 22vh, 300px);
-  width: 38%;
-  height: min(48vh, 520px);
+  right: 5.8%;
+  top: clamp(92px, 13.5vh, 150px);
+  width: 34.5%;
+  height: 43vh;
+  max-height: 430px;
+  min-height: 300px;
   display: flex;
   align-items: flex-start;
   justify-content: center;
@@ -131,7 +130,7 @@ body {
   height: 100%;
   display: block;
   object-fit: contain;
-  object-position: 50% 15%;
+  object-position: 50% 50%;
   filter: contrast(1.06) saturate(1.05);
 }
 
@@ -151,7 +150,7 @@ body {
   .copy-column { left: 24px; top: 43%; width: calc(100% - 48px); }
   .skull-column {
     right: 9%;
-    top: clamp(110px, 16vh, 180px);
+    top: clamp(90px, 12vh, 130px);
     width: 82%;
     height: min(38vh, 330px);
   }
