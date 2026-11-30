@@ -1,16 +1,15 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Manrope:wght@300;400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@300;400&family=DM+Sans:wght@300;400;500&display=swap');
 
 :root {
   --night: #090832;
-  --text: #aaaec4;
-  --link: #aeb4d8;
-  --button: #6ce3ce;
+  --text: #adb1c7;
+  --quiet: #999daf;
+  --mint: #75d8c8;
 }
 
 * { box-sizing: border-box; }
 
 html, body { margin: 0; min-height: 100%; }
-
 html { scroll-behavior: smooth; }
 
 body {
@@ -22,12 +21,10 @@ body {
 
 .landing {
   position: relative;
-  width: 100%;
   min-height: 100vh;
+  width: 100%;
   overflow: hidden;
-  background:
-    radial-gradient(circle at 43% 50%, rgba(31, 32, 94, 0.08), transparent 32%),
-    var(--night);
+  background: var(--night);
 }
 
 .copy-column {
@@ -35,19 +32,18 @@ body {
   z-index: 2;
   left: 3.05%;
   top: 37.2%;
-  width: 52.5%;
+  width: 53%;
 }
 
 .who {
-  margin: 0 0 12px;
+  margin: 0 0 13px;
   font-family: Georgia, "Times New Roman", serif;
-  font-size: clamp(34px, 2.55vw, 43px);
-  line-height: 0.9;
+  font-size: clamp(36px, 3vw, 46px);
+  line-height: 0.85;
   font-style: italic;
   font-weight: 400;
   letter-spacing: -2px;
-  color: #2ebd34;
-  background: linear-gradient(90deg, #4dca3a 0%, #1463a9 68%, #b41a83 100%);
+  background: linear-gradient(90deg, #4cc44c 0%, #247bb4 58%, #b72d86 100%);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -58,9 +54,9 @@ body {
   width: 92px;
   height: 112px;
   object-fit: cover;
-  object-position: 50% 30%;
+  object-position: 50% 27%;
   margin: 0 0 19px;
-  filter: saturate(0.82) contrast(1.02);
+  filter: saturate(0.85) contrast(1.03);
 }
 
 .bio {
@@ -71,26 +67,19 @@ body {
   letter-spacing: -0.15px;
 }
 
-.afterword {
+.afterword,
+.portfolio-links {
   max-width: 700px;
   margin: 0 0 19px;
   font-size: 10.5px;
   line-height: 1.9;
-  color: #969bb0;
+  color: var(--quiet);
 }
 
-.portfolio-links {
-  max-width: 700px;
-  margin: 0 0 23px;
-  font-size: 10.5px;
-  line-height: 1.9;
-  color: #989daf;
-}
-
+.portfolio-links { margin-bottom: 23px; }
 .portfolio-links a {
   color: inherit;
   text-decoration: underline;
-  text-decoration-thickness: 1px;
   text-underline-offset: 2px;
 }
 
@@ -101,25 +90,23 @@ body {
   height: 34px;
   min-width: 55px;
   padding: 0 10px;
-  border: 1px solid #70dac9;
-  background: rgba(8, 8, 49, 0.82);
+  border: 1px solid #68d0c1;
+  background: rgba(9, 8, 50, 0.9);
   color: #f1f3fb;
   font-family: Georgia, "Times New Roman", serif;
   font-size: 12px;
   font-style: italic;
   font-weight: 700;
   text-decoration: none;
-  box-shadow:
-    -2px -2px 0 #332275,
-    2px 2px 0 #55b9c4;
+  box-shadow: -2px -2px 0 #332275, 2px 2px 0 #55b9c4;
 }
 
 .skull-column {
   position: absolute;
   z-index: 1;
-  right: 11.2%;
+  right: 10.5%;
   top: 10.5%;
-  width: 33.5%;
+  width: 38%;
   height: 48%;
   display: flex;
   align-items: flex-start;
@@ -129,54 +116,35 @@ body {
 .skull {
   width: 100%;
   height: 100%;
+  display: block;
   object-fit: contain;
   object-position: 50% 15%;
-  filter: saturate(1.12) contrast(1.08);
+  filter: contrast(1.06) saturate(1.05);
 }
 
-.archived-work {
+.archived {
   position: absolute;
   left: 3.05%;
-  bottom: 0;
-  width: 200px;
-  height: 1px;
-  overflow: hidden;
+  top: 100vh;
+  width: calc(100% - 6.1%);
+  min-height: 320px;
+  padding: 70px 0;
   color: transparent;
+  pointer-events: none;
 }
 
 @media (max-width: 900px) {
   .landing { min-height: 760px; }
-
-  .copy-column {
-    left: 24px;
-    top: 45%;
-    width: calc(100% - 48px);
-  }
-
-  .skull-column {
-    right: 9%;
-    top: 4%;
-    width: 82%;
-    height: 38%;
-  }
-
+  .copy-column { left: 24px; top: 43%; width: calc(100% - 48px); }
+  .skull-column { right: 9%; top: 3%; width: 82%; height: 38%; }
   .who { font-size: 37px; }
   .portrait { width: 78px; height: 94px; }
-  .bio { max-width: 620px; }
 }
 
 @media (max-width: 560px) {
-  .landing { min-height: 760px; }
-
-  .copy-column { top: 43%; }
-
-  .skull-column {
-    right: 4%;
-    top: 2%;
-    width: 92%;
-    height: 34%;
-  }
-
+  .landing { min-height: 800px; }
+  .copy-column { left: 20px; top: 42%; width: calc(100% - 40px); }
+  .skull-column { right: 4%; top: 2%; width: 92%; height: 34%; }
   .portrait { width: 72px; height: 88px; }
   .bio { font-size: 11.5px; line-height: 1.75; }
   .afterword, .portfolio-links { font-size: 9.5px; }
