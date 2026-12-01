@@ -1,15 +1,48 @@
 /* Conversational UX project page styles */
 .cuxd-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  row-gap: 0;
   width: 100%;
   max-width: none;
   margin: 0;
-  padding: 24px 1%;
+  padding: 66px 1% 24px;
   text-align: left;
   background-color: #f7f7f6;
   background-image: radial-gradient(#c9c9c9 1px, transparent 1.5px);
   background-size: 24px 24px;
 }
+.cuxd-hero::before {
+  grid-row: 1;
+  content: "Conversational UX Design";
+  display: block;
+  max-width: 1200px;
+  margin: 0 auto 12px;
+  color: #222;
+  font-family: "Manrope", "DM Sans", Arial, sans-serif;
+  font-size: clamp(36px, 5vw, 64px);
+  font-style: italic;
+  font-weight: 300;
+  line-height: 1.15;
+  letter-spacing: -2px;
+  text-align: center;
+}
+.cuxd-hero::after {
+  grid-row: 2;
+  content: "Advances in AI and voice technologies have enabled platforms that support conversational interactions between people and devices. I learned to design effective, human-centered conversational interfaces, exploring chatbots, intelligent assistants, and other VUIs. I studied the conversational design process, current best practices, and ethical considerations. Using Voiceflow, I prototyped a conversational bot to apply these concepts in practice.";
+  display: block;
+  max-width: 1600px;
+  margin: 0 auto 112px;
+  color: #666;
+  font-family: "DM Sans", Arial, sans-serif;
+  font-size: clamp(17px, 1.6vw, 25px);
+  font-style: italic;
+  font-weight: 400;
+  line-height: 1.8;
+  text-align: center;
+}
 .cuxd-board {
+  grid-row: 3;
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   grid-template-rows: auto auto;
@@ -235,7 +268,13 @@
 }
 
 @media (max-width: 900px) {
-  .cuxd-hero { padding: 18px 12px; }
+  .cuxd-hero { padding: 50px 12px 18px; }
+  .cuxd-hero::after {
+    max-width: 700px;
+    margin-bottom: 64px;
+    font-size: clamp(16px, 2.2vw, 20px);
+    line-height: 1.65;
+  }
   .cuxd-board {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     column-gap: 16px;
@@ -261,6 +300,9 @@
   .cuxd-training { font-size: 11px; }
 }
 @media (max-width: 560px) {
+  .cuxd-hero { padding: 38px 12px 18px; }
+  .cuxd-hero::before { font-size: 34px; letter-spacing: -1px; }
+  .cuxd-hero::after { margin-bottom: 48px; font-size: 16px; }
   .cuxd-board { grid-template-columns: 1fr; }
   .cuxd-card { aspect-ratio: .7; }
   .cuxd-emergency,
