@@ -140,7 +140,7 @@ body {
   object-fit: contain;
   object-position: 50% 50%;
   filter: contrast(1.06) saturate(1.05);
-  transform: scale(2);
+  transform: scale(1.4);
 }
 
 .archived {
