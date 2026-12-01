@@ -152,6 +152,8 @@ body {
 
 .project-actions p {
   margin-top: 12px;
+  font-size: 11px;
+  line-height: 1.75;
   font-weight: 300 !important;
 }
 
@@ -241,6 +243,6 @@ body {
   .project-hero { padding: 70px 18px 50px; }
   .project-summary,
   .project-copy,
-  .project-actions p { font-size: 15px; }
+  .project-actions p { font-size: 11px; }
   .project-reviews { grid-template-columns: 1fr; }
 }
