@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Emotion AI — Anisa Khan</title>
-    <link rel="stylesheet" href="project-page.css?v=emotion-ai-hover-1" />
+    <link rel="stylesheet" href="project-page.css?v=ei-poster-2" />
   </head>
   <body id="top">
     <header class="project-nav">
@@ -22,11 +22,15 @@
           These systems aim to create more natural and intuitive interactions between humans and machines by enabling devices to understand and react to emotional states. In 2023, I directed a qualitative interview to capture firsthand experiences and perceptions of how individuals engage emotionally with technology designed to detect, interpret, and respond to human emotions by analyzing various data sources such as facial expressions, voice tone, physiological signals, and gestures. Following this, a comprehensive literary review was conducted to map the current landscape of Emotion AI research, examining theoretical frameworks, methodologies, and ethical considerations. Building on these foundational insights, in 2024, another project explored "Cute Aesthetics" as a design approach to enhance emotional engagement and user comfort with AI systems.
         </p>
 
-        <div class="project-video">
+        <div class="project-video" id="ei-video">
+          <button class="project-video-poster" type="button" aria-label="Play Emotion AI project video">
+            <img src="EI%20video%20image%20Medium.jpeg" alt="Emotion AI project poster" />
+            <span class="project-video-play" aria-hidden="true">▶</span>
+          </button>
           <iframe
             src="https://drive.google.com/file/d/1Vq1p5MyMSH49o_lZtodYFGjlzHv4IQQh/preview"
             title="Emotion AI project video"
-            allow="autoplay"
+            allow="autoplay; fullscreen"
             allowfullscreen>
           </iframe>
         </div>
@@ -64,5 +68,16 @@
       <p>© Anisa Khan — (except where cited)</p>
       <a href="#top" aria-label="Back to top">↑</a>
     </footer>
+
+    <script>
+      const eiVideo = document.querySelector("#ei-video");
+      const eiPoster = eiVideo.querySelector(".project-video-poster");
+      const eiFrame = eiVideo.querySelector("iframe");
+
+      eiPoster.addEventListener("click", () => {
+        eiPoster.hidden = true;
+        eiFrame.src = "https://drive.google.com/file/d/1Vq1p5MyMSH49o_lZtodYFGjlzHv4IQQh/preview?autoplay=1";
+      });
+    </script>
   </body>
 </html>
