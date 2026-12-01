@@ -48,9 +48,9 @@ body {
 .project-summary {
   max-width: 760px;
   margin: 0 auto 42px;
-  color: #777;
-  font-size: 15px;
-  line-height: 1.7;
+  color: #666;
+  font-size: 16px;
+  line-height: 1.75;
 }
 
 .project-video {
@@ -141,19 +141,22 @@ body {
   color: #39FF14;
 }
 
-.project-copy {
+.project-copy,
+.project-actions p {
   max-width: 840px;
   margin: 40px auto 28px;
-  font-size: 14px;
-  line-height: 1.7;
+  color: #555;
+  font-size: 16px;
+  line-height: 1.75;
 }
 
 .project-actions p {
+  margin-top: 12px;
   font-weight: 300 !important;
 }
 
 .project-actions p strong {
-  font-weight: inherit;
+  font-weight: 300;
 }
 
 .project-actions a,
@@ -198,8 +201,9 @@ body {
 
 .project-reviews p {
   margin: 0;
-  font-size: 13px;
-  line-height: 1.7;
+  color: #555;
+  font-size: 14px;
+  line-height: 1.75;
 }
 
 .project-future {
@@ -237,5 +241,8 @@ body {
   .project-nav { height: 56px; padding: 0 20px; }
   .project-nav nav { gap: 20px; }
   .project-hero { padding: 70px 18px 50px; }
+  .project-summary,
+  .project-copy,
+  .project-actions p { font-size: 15px; }
   .project-reviews { grid-template-columns: 1fr; }
 }
