@@ -95,6 +95,9 @@ a { color: inherit; }
 }
 
 .social-link {
+  width: 20px;
+  height: 20px;
+  flex: 0 0 20px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -109,13 +112,10 @@ a { color: inherit; }
   outline-offset: 4px;
 }
 
-.linkedin-icon,
-.linkedin-icon svg { width: 19px; height: 19px; }
-.instagram-icon,
-.instagram-icon svg { width: 16px; height: 16px; }
-.mail-icon,
-.mail-icon svg { width: 17px; height: 14px; }
 .social-link svg { display: block; fill: currentColor; }
+.linkedin-icon svg { width: 19px; height: 19px; }
+.instagram-icon svg { width: 16px; height: 16px; }
+.mail-icon svg { width: 20px; height: 16px; }
 
 .down-arrow {
   position: absolute;
