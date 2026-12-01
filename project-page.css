@@ -155,9 +155,7 @@ body {
   font-weight: 300 !important;
 }
 
-.project-actions p strong {
-  font-weight: 300;
-}
+.project-actions p strong { font-weight: 300; }
 
 .project-actions a,
 .project-reviews a {
