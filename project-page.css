@@ -127,6 +127,10 @@ body {
   line-height: 1.7;
 }
 
+.project-actions p strong {
+  font-weight: 700;
+}
+
 .project-actions a,
 .project-reviews a {
   display: inline-block;
