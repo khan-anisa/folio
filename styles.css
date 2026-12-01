@@ -140,6 +140,7 @@ body {
   object-fit: contain;
   object-position: 50% 50%;
   filter: contrast(1.06) saturate(1.05);
+  transform: scale(2);
 }
 
 .archived {
@@ -162,6 +163,7 @@ body {
     width: 82%;
     height: min(38vh, 330px);
   }
+  .skull { transform: none; }
   .who { font-size: 37px; }
   .portrait { width: 78px; height: 94px; }
 }
