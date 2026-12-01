@@ -37,11 +37,11 @@ body {
 
 .who {
   margin: 0 0 13px;
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: "Manrope", "DM Sans", Arial, sans-serif;
   font-size: clamp(36px, 3vw, 46px);
   line-height: 0.85;
   font-style: italic;
-  font-weight: 400;
+  font-weight: 300;
   letter-spacing: -2px;
   background: linear-gradient(90deg, #4cc44c 0%, #247bb4 58%, #b72d86 100%);
   -webkit-background-clip: text;
