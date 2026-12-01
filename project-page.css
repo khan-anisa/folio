@@ -10,6 +10,8 @@ body {
   font-weight: 300;
 }
 
+:root { --neon-green: #39FF14; }
+
 .project-nav {
   height: 60px;
   display: flex;
@@ -78,8 +80,8 @@ body {
   margin-top: 14px;
   padding: 8px 14px;
   border-radius: 999px;
-  background: #8b7d6b;
-  color: #fff;
+  background: #39FF14;
+  color: #000;
   font-size: 11px;
   text-decoration: none;
 }
@@ -111,7 +113,7 @@ body {
 .project-future {
   max-width: 820px;
   margin: 70px auto 20px;
-  color: #69b56d;
+  color: #39FF14;
   font-size: clamp(20px, 3vw, 32px);
   font-style: italic;
   line-height: 1.35;
@@ -134,7 +136,7 @@ body {
 .project-footer a {
   position: absolute;
   right: 3.2%;
-  color: #82bf69;
+  color: #39FF14;
   font-size: 27px;
   text-decoration: none;
 }

@@ -10,6 +10,8 @@ body {
   font-weight: 300;
 }
 
+:root { --neon-green: #39FF14; }
+
 a { color: inherit; }
 
 .site-header {
@@ -165,7 +167,7 @@ a { color: inherit; }
 }
 
 .work-item:focus-visible {
-  outline: 3px solid #82bf69;
+  outline: 3px solid #39FF14;
   outline-offset: -3px;
 }
 
@@ -191,7 +193,7 @@ a { color: inherit; }
 .back-to-top {
   position: absolute;
   right: 3.2%;
-  color: #82bf69;
+  color: #39FF14;
   font-family: Arial, sans-serif;
   font-size: 27px;
   text-decoration: none;

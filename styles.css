@@ -1,10 +1,10 @@
 @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@300;400&family=DM+Sans:wght@300;400;500&display=swap');
-
 :root {
   --night: #000000;
   --text: #adb1c7;
   --quiet: #999daf;
-  --mint: #75d8c8;
+  --mint: #39FF14;
+  --neon-green: #39FF14;
 }
 
 * { box-sizing: border-box; }
@@ -43,7 +43,7 @@ body {
   font-style: italic;
   font-weight: 300;
   letter-spacing: -2px;
-  background: linear-gradient(90deg, #4cc44c 0%, #247bb4 58%, #b72d86 100%);
+  background: linear-gradient(90deg, #39FF14 0%, #247bb4 58%, #b72d86 100%);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -100,7 +100,7 @@ body {
   width: 57px;
   height: 27px;
   padding: 0;
-  border: 1px solid #00ff00;
+  border: 1px solid #39FF14;
   border-radius: 3px;
   background: #000;
   color: #f4f4f4;
@@ -110,13 +110,13 @@ body {
   font-weight: 700;
   line-height: 1;
   text-decoration: none;
-  box-shadow: 1px 1px 0 #65c8bf;
+  box-shadow: 1px 1px 0 #39FF14;
 }
 
 .explore:hover,
 .explore:focus-visible {
   background: #07100d;
-  border-color: #64c69a;
+  border-color: #39FF14;
 }
 
 .skull-column {
