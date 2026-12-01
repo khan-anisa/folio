@@ -136,17 +136,37 @@ a { color: inherit; }
 }
 
 .work-item {
+  position: relative;
+  display: block;
   margin: 0;
   aspect-ratio: 1.27 / 1;
   overflow: hidden;
   background: #e5e5e5;
+  text-decoration: none;
 }
 
 .work-item img {
+  position: absolute;
+  inset: 0;
   display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
+}
+
+.work-item .work-hover {
+  opacity: 0;
+  transition: opacity 220ms ease;
+}
+
+.work-item:hover .work-hover,
+.work-item:focus-visible .work-hover {
+  opacity: 1;
+}
+
+.work-item:focus-visible {
+  outline: 3px solid #82bf69;
+  outline-offset: -3px;
 }
 
 .site-footer {
