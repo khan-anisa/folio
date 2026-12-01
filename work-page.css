@@ -94,45 +94,28 @@ a { color: inherit; }
   color: #292929;
 }
 
-.social-icons > span:first-child {
-  font-family: Arial, sans-serif;
-  font-size: 19px;
-  font-weight: 700;
-  letter-spacing: -1px;
+.social-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  color: inherit;
+  text-decoration: none;
+  line-height: 0;
 }
 
-.instagram-icon {
-  position: relative;
-  width: 15px;
-  height: 15px;
-  border: 1.8px solid currentColor;
-  border-radius: 4px;
+.social-link:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
 }
 
-.instagram-icon::before {
-  position: absolute;
-  content: "";
-  width: 5px;
-  height: 5px;
-  border: 1.5px solid currentColor;
-  border-radius: 50%;
-  left: 3.2px;
-  top: 3.2px;
-}
-
-.instagram-icon::after {
-  position: absolute;
-  content: "";
-  width: 2px;
-  height: 2px;
-  top: 2px;
-  right: 2px;
-  border-radius: 50%;
-  background: currentColor;
-}
-
-.mail-icon { width: 17px; height: 14px; display: block; }
-.mail-icon svg { width: 100%; height: 100%; fill: currentColor; }
+.linkedin-icon,
+.linkedin-icon svg { width: 19px; height: 19px; }
+.instagram-icon,
+.instagram-icon svg { width: 16px; height: 16px; }
+.mail-icon,
+.mail-icon svg { width: 17px; height: 14px; }
+.social-link svg { display: block; fill: currentColor; }
 
 .down-arrow {
   position: absolute;
