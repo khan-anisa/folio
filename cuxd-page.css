@@ -327,3 +327,26 @@
   .cuxd-scenario,
   .cuxd-three-scenarios { font-size: 15px; }
 }
+
+/* Match the Emotion AI page's shared project title and summary typography. */
+.cuxd-hero::before {
+  max-width: none;
+  margin: 0 auto 22px;
+  color: #333;
+  font-family: inherit;
+  font-size: clamp(38px, 5vw, 64px);
+  font-style: normal;
+  font-weight: 300;
+  line-height: normal;
+  letter-spacing: -2px;
+}
+.cuxd-hero::after {
+  max-width: 760px;
+  margin: 0 auto 42px;
+  color: #666;
+  font-family: inherit;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 300;
+  line-height: 1.75;
+}
