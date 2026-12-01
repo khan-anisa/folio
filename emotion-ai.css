@@ -119,9 +119,6 @@
   transition: background-color 160ms ease, color 160ms ease;
 }
 
-/* Keep the Interview link label aligned with the Summary of Findings button label. */
-.project-actions > a { font-size: 11px; }
-
 .project-actions a:hover,
 .project-actions a:focus-visible,
 .project-reviews a:hover,
