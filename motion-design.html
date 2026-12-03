@@ -10,7 +10,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="project-page.css" />
-    <link rel="stylesheet" href="motion-design.css" />
+    <link rel="stylesheet" href="motion-design.css?v=motion-video-controls-1" />
   </head>
   <body id="top">
     <header class="project-nav">
@@ -30,6 +30,8 @@
       <article class="motion-project" aria-label="Nature Heals - The Return">
         <div class="motion-video">
           <iframe src="https://drive.google.com/file/d/1H7wzE3c_0_VxY04EMewrpTN0BS2A4IxS/preview" title="Nature Heals - The Return video" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+          <button class="motion-video-play" type="button" aria-label="Play Nature Heals - The Return video" hidden>▶</button>
+          <button class="motion-video-back" type="button" hidden>← Back to project</button>
         </div>
         <div class="motion-copy">
           <p><strong>"Nature Heals" - The Return</strong> is about a person who is in a dark place, and has an emotional outburst following dark feelings. But nature in its utmost selfless being, appears to replenish the spirit identity of the human, and the human recovers well and their emotions find a better standing. In time, and because of the act of goodness, the tree representing as a nature motif in our story, also bears fruit.</p>
@@ -46,6 +48,8 @@
       <article class="motion-project" aria-label="See">
         <div class="motion-video">
           <iframe src="https://drive.google.com/file/d/1oBIzIkbZYJpROSAtCVNb1po9xfL9g-HC/preview" title="See video" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+          <button class="motion-video-play" type="button" aria-label="Play See video" hidden>▶</button>
+          <button class="motion-video-back" type="button" hidden>← Back to project</button>
         </div>
         <div class="motion-copy">
           <p><strong>"See" 見える</strong></p>
@@ -64,6 +68,8 @@
       <article class="motion-project motion-project-zareen" aria-label="Zareen">
         <div class="motion-video">
           <iframe src="https://drive.google.com/file/d/1ER8xFd9hXeUqwyaJUV733hIQA5LZJtlj/preview" title="Zareen video" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+          <button class="motion-video-play" type="button" aria-label="Play Zareen video" hidden>▶</button>
+          <button class="motion-video-back" type="button" hidden>← Back to project</button>
         </div>
         <div class="motion-copy">
           <p><strong>Zareen</strong> is a bilingual logo in English and Arabic. Using the origins of how traditional Arabic fabric is made (it's made by sewing together a golden and a silver thread forming a loop), I created the logo for Zareen which means Golden. Using the unique built structure of the fabric, I designed the logo word mark. The dots depict the phonetic quality of the alphabets, and these were made to look like sequins because the traditional wear also uses sequins heavily in their fusion creations.</p>
@@ -80,5 +86,28 @@
       <p>© 2025 – Anisa Khan – (except where cited)</p>
       <a href="#top" aria-label="Back to top">↑</a>
     </footer>
+    <script>
+      document.querySelectorAll(".motion-video").forEach((video) => {
+        const frame = video.querySelector("iframe");
+        const play = video.querySelector(".motion-video-play");
+        const back = video.querySelector(".motion-video-back");
+        const videoUrl = frame.src;
+
+        play.hidden = false;
+        play.addEventListener("click", () => {
+          play.hidden = true;
+          back.hidden = false;
+          frame.src = `${videoUrl}?autoplay=1`;
+          frame.focus();
+        });
+
+        back.addEventListener("click", () => {
+          frame.src = videoUrl;
+          back.hidden = true;
+          play.hidden = false;
+          play.focus();
+        });
+      });
+    </script>
   </body>
 </html>
