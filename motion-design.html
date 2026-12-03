@@ -10,7 +10,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="project-page.css" />
-    <link rel="stylesheet" href="motion-design.css?v=motion-video-controls-1" />
+    <link rel="stylesheet" href="motion-design.css?v=motion-video-controls-2" />
   </head>
   <body id="top">
     <header class="project-nav">
@@ -30,9 +30,13 @@
       <article class="motion-project" aria-label="Nature Heals - The Return">
         <div class="motion-video">
           <iframe src="https://drive.google.com/file/d/1H7wzE3c_0_VxY04EMewrpTN0BS2A4IxS/preview" title="Nature Heals - The Return video" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-          <button class="motion-video-play" type="button" aria-label="Play Nature Heals - The Return video" hidden>▶</button>
+          <button class="motion-video-poster" type="button" aria-label="Play Nature Heals - The Return video" hidden>
+            <img src="https://drive.google.com/thumbnail?id=1H7wzE3c_0_VxY04EMewrpTN0BS2A4IxS&amp;sz=w1600" alt="" />
+            <span class="motion-video-play" aria-hidden="true">▶</span>
+          </button>
           <button class="motion-video-back" type="button" hidden>← Back to project</button>
         </div>
+        <p class="motion-video-notice" hidden>Video thumbnail unavailable; use the player controls above.</p>
         <div class="motion-copy">
           <p><strong>"Nature Heals" - The Return</strong> is about a person who is in a dark place, and has an emotional outburst following dark feelings. But nature in its utmost selfless being, appears to replenish the spirit identity of the human, and the human recovers well and their emotions find a better standing. In time, and because of the act of goodness, the tree representing as a nature motif in our story, also bears fruit.</p>
           <p>The ball in the first frame depicts the human headspace. In the burst scene, the ball represents diverse emotions, of varied scale and weight. Eventually, other ball(s) in the later tree scene show fruit bearing. The visual and story-line explore a metaphorical narrative.</p>
@@ -48,9 +52,13 @@
       <article class="motion-project" aria-label="See">
         <div class="motion-video">
           <iframe src="https://drive.google.com/file/d/1oBIzIkbZYJpROSAtCVNb1po9xfL9g-HC/preview" title="See video" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-          <button class="motion-video-play" type="button" aria-label="Play See video" hidden>▶</button>
+          <button class="motion-video-poster" type="button" aria-label="Play See video" hidden>
+            <img src="https://drive.google.com/thumbnail?id=1oBIzIkbZYJpROSAtCVNb1po9xfL9g-HC&amp;sz=w1600" alt="" />
+            <span class="motion-video-play" aria-hidden="true">▶</span>
+          </button>
           <button class="motion-video-back" type="button" hidden>← Back to project</button>
         </div>
+        <p class="motion-video-notice" hidden>Video thumbnail unavailable; use the player controls above.</p>
         <div class="motion-copy">
           <p><strong>"See" 見える</strong></p>
           <p>The concept for the invite is inspired by the artist Junji Ito, whose exhibition invite storyboard signifies the dark manga genre—typically a signature style of the artist.</p>
@@ -68,9 +76,13 @@
       <article class="motion-project motion-project-zareen" aria-label="Zareen">
         <div class="motion-video">
           <iframe src="https://drive.google.com/file/d/1ER8xFd9hXeUqwyaJUV733hIQA5LZJtlj/preview" title="Zareen video" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-          <button class="motion-video-play" type="button" aria-label="Play Zareen video" hidden>▶</button>
+          <button class="motion-video-poster" type="button" aria-label="Play Zareen video" hidden>
+            <img src="https://drive.google.com/thumbnail?id=1ER8xFd9hXeUqwyaJUV733hIQA5LZJtlj&amp;sz=w1600" alt="" />
+            <span class="motion-video-play" aria-hidden="true">▶</span>
+          </button>
           <button class="motion-video-back" type="button" hidden>← Back to project</button>
         </div>
+        <p class="motion-video-notice" hidden>Video thumbnail unavailable; use the player controls above.</p>
         <div class="motion-copy">
           <p><strong>Zareen</strong> is a bilingual logo in English and Arabic. Using the origins of how traditional Arabic fabric is made (it's made by sewing together a golden and a silver thread forming a loop), I created the logo for Zareen which means Golden. Using the unique built structure of the fabric, I designed the logo word mark. The dots depict the phonetic quality of the alphabets, and these were made to look like sequins because the traditional wear also uses sequins heavily in their fusion creations.</p>
           <div class="music-statement">
@@ -89,14 +101,32 @@
     <script>
       document.querySelectorAll(".motion-video").forEach((video) => {
         const frame = video.querySelector("iframe");
-        const play = video.querySelector(".motion-video-play");
+        const poster = video.querySelector(".motion-video-poster");
+        const image = poster.querySelector("img");
         const back = video.querySelector(".motion-video-back");
+        const notice = video.parentElement.querySelector(".motion-video-notice");
         const videoUrl = frame.src;
 
-        play.hidden = false;
-        play.addEventListener("click", () => {
-          play.hidden = true;
+        const showPoster = () => {
+          notice.hidden = true;
+          poster.hidden = false;
+          frame.tabIndex = -1;
+        };
+        const showPlayer = () => {
+          notice.hidden = false;
+        };
+
+        image.addEventListener("load", showPoster);
+        image.addEventListener("error", showPlayer);
+        if (image.complete) {
+          if (image.naturalWidth) showPoster();
+          else showPlayer();
+        }
+
+        poster.addEventListener("click", () => {
+          poster.hidden = true;
           back.hidden = false;
+          frame.removeAttribute("tabindex");
           frame.src = `${videoUrl}?autoplay=1`;
           frame.focus();
         });
@@ -104,8 +134,9 @@
         back.addEventListener("click", () => {
           frame.src = videoUrl;
           back.hidden = true;
-          play.hidden = false;
-          play.focus();
+          poster.hidden = false;
+          frame.tabIndex = -1;
+          poster.focus();
         });
       });
     </script>
