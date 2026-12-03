@@ -10,7 +10,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="project-page.css?v=sg-reference-layout" />
-    <link rel="stylesheet" href="serious-games.css?v=sg-clean-background" />
+    <link rel="stylesheet" href="serious-games.css?v=sg-video-thumbnail" />
   </head>
   <body id="top">
     <header class="project-nav">
@@ -28,13 +28,18 @@
           Storytelling unfolds through a variety of methods, blending constraint-based techniques like Oulipo with playful, game-inspired experiments. These approaches stand alongside traditional narrative forms and other creative practices, all developed through original scripting, conceptualizing, and filming. Drawing inspiration from Johan Huizinga’s <em>Homo Ludens</em>, which highlights the connection between art and play, structure, rules, and spontaneity become flexible tools for uncovering new possibilities across media.
         </p>
 
-        <div class="sg-video" aria-label="Serious Games video">
+        <div class="sg-video" id="sg-video" aria-label="Serious Games video">
+          <button class="sg-video-poster" type="button" aria-label="Play Serious Games video" hidden>
+            <img src="SG-video-thumbnail.png" alt="" />
+            <span class="sg-video-play" aria-hidden="true">▶</span>
+          </button>
           <iframe
             src="https://drive.google.com/file/d/1fQJ33t6OR05pUWonjSEghVFy0OoxA4zN/preview"
             title="Serious Games video"
             allow="autoplay; fullscreen; picture-in-picture"
             allowfullscreen>
           </iframe>
+          <button class="sg-video-back" type="button" hidden>← Back to project</button>
         </div>
 
         <a class="sg-screenplay" href="https://drive.google.com/file/d/1zJ22cxJmxLhzGb6l9Luu5KLMAX0ZINMH/view?usp=sharing" target="_blank" rel="noopener noreferrer">Animus - Screenplay</a>
@@ -45,5 +50,27 @@
       <p>© 2025 – Anisa Khan – (except where cited)</p>
       <a href="#top" aria-label="Back to top">↑</a>
     </footer>
+    <script>
+      const sgVideo = document.querySelector("#sg-video");
+      const sgPoster = sgVideo.querySelector(".sg-video-poster");
+      const sgFrame = sgVideo.querySelector("iframe");
+      const sgBack = sgVideo.querySelector(".sg-video-back");
+      const sgVideoUrl = sgFrame.src;
+
+      sgPoster.hidden = false;
+      sgPoster.addEventListener("click", () => {
+        sgPoster.hidden = true;
+        sgBack.hidden = false;
+        sgFrame.src = `${sgVideoUrl}?autoplay=1`;
+        sgFrame.focus();
+      });
+
+      sgBack.addEventListener("click", () => {
+        sgFrame.src = sgVideoUrl;
+        sgBack.hidden = true;
+        sgPoster.hidden = false;
+        sgPoster.focus();
+      });
+    </script>
   </body>
 </html>
