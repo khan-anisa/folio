@@ -6,12 +6,7 @@
   min-height: calc(100vh - 190px);
   padding: 58px 28px 24px;
   text-align: center;
-  background-color: #f7f7f6;
-  background-image:
-    linear-gradient(rgba(255, 255, 255, .78), rgba(255, 255, 255, .78)),
-    url("Firefly-starry-sky-659-portfolio.png");
-  background-position: center;
-  background-size: cover;
+  background: #f7f7f6;
 }
 
 .sg-hero h1 {
