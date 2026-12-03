@@ -35,7 +35,7 @@
 }
 
 .sd-summary {
-  max-width: 1080px;
+  max-width: 760px;
   margin: 0 auto 30px;
   color: #171717;
   font-size: clamp(16px, 1.2vw, 22px);
