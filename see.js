@@ -10,7 +10,8 @@ document.querySelectorAll(".see-expandable-image").forEach((link) => {
     const image = link.querySelector("img");
     dialogImage.src = image.src;
     dialogImage.alt = image.alt;
-    dialogCaption.textContent = link.querySelector(".see-expandable-image-caption").textContent;
+    const caption = link.querySelector(".see-expandable-image-caption") || link.closest("figure").querySelector("figcaption");
+    dialogCaption.textContent = caption.textContent;
     imageDialog.showModal();
   });
 });
