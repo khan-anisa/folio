@@ -30,6 +30,8 @@
   border-radius: 50%;
   background: rgb(0 0 0 / 80%);
   color: #fff;
+  opacity: 0;
+  transition: opacity .2s ease;
 }
 .see-zoom-icon svg { width: 24px; height: 24px; }
 .see-expandable-image-caption {
@@ -37,26 +39,28 @@
   right: 0;
   bottom: 0;
   left: 0;
-  display: -webkit-box;
+  display: block;
   overflow: hidden;
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp: 2;
-  padding: 10px 12px;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  padding: 5px 8px;
   background: rgb(0 0 0 / 82%);
   color: #fff;
-  font: 400 14px/1.4 "Roboto Slab", Georgia, serif;
+  font: 400 11px/1.4 "Roboto Slab", Georgia, serif;
   opacity: 0;
   transition: opacity .2s ease;
 }
+.see-expandable-image:hover .see-zoom-icon,
+.see-expandable-image:focus-visible .see-zoom-icon,
 .see-expandable-image:hover .see-expandable-image-caption,
 .see-expandable-image:focus-visible .see-expandable-image-caption { opacity: 1; }
 .see-expandable-image:focus-visible { outline: 2px solid #222; outline-offset: 3px; }
 .see-image-dialog {
   box-sizing: border-box;
-  width: min(90vw, 1280px);
+  width: min(96vw, 144vh, 1500px);
   max-width: none;
-  max-height: 90vh;
-  padding: 48px 16px 16px;
+  max-height: 96vh;
+  padding: 0;
   border: 0;
   background: #111;
   color: #fff;
@@ -64,17 +68,29 @@
 .see-image-dialog::backdrop { background: rgb(0 0 0 / 80%); }
 .see-image-dialog-close {
   position: absolute;
-  top: 4px;
-  right: 12px;
+  z-index: 1;
+  top: 8px;
+  right: 8px;
   padding: 0 8px;
   border: 0;
-  background: transparent;
+  border-radius: 50%;
+  background: rgb(0 0 0 / 80%);
   color: #fff;
   font: 32px/1.2 Arial, sans-serif;
   cursor: pointer;
 }
-.see-image-dialog-image { display: block; width: 100%; max-height: 60vh; object-fit: contain; }
-.see-image-dialog-caption { margin: 16px auto 0; max-width: 1000px; font: 400 clamp(14px, 1.8vw, 22px)/1.4 "Roboto Slab", Georgia, serif; text-align: center; }
+.see-image-dialog-image { display: block; width: 100%; height: auto; }
+.see-image-dialog-caption {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  margin: 0;
+  padding: 5px 12px;
+  background: rgb(0 0 0 / 85%);
+  font: 400 12px/1.4 "Roboto Slab", Georgia, serif;
+  text-align: center;
+}
 .see-page figcaption { margin-top: 6px; color: #888; font-size: 11px; }
 .see-page a { color: inherit; }
 .see-page h3 { margin: 0 0 16px; font-size: 15px; }
@@ -236,6 +252,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .see-zoom-icon,
   .see-expandable-image-caption { transition: none; }
 }
 
