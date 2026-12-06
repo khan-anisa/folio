@@ -17,20 +17,23 @@ body {
   background: #fff;
 }
 .case-study-nav { font-family: "Manrope", Arial, sans-serif; line-height: normal; }
-.opening { position: relative; margin-bottom: 65px; }
-.opening-title { position: relative; width: 58%; }
+.opening {
+  display: grid;
+  grid-template-columns: minmax(0, 420px) minmax(0, 250px);
+  gap: 24px;
+  align-items: start;
+  margin-bottom: 65px;
+}
+.opening-title { min-width: 0; }
 .opening-title > p,
 .opening-title h1 { font-family: "Manrope", Arial, sans-serif; font-weight: 400; }
 .opening-title > p { margin: 0 0 18px; font-size: 24px; }
 .opening-title h1 { margin: 22px 0; font-size: clamp(24px, 2.5vw, 32px); line-height: 1.4; }
 .opening-title em { font-size: 13px; }
 .seed-marks {
-  position: absolute;
-  top: 0;
-  right: -44%;
-  width: 180px;
-  height: 125px;
-  object-fit: contain;
+  display: block;
+  width: 100%;
+  height: auto;
 }
 .columns {
   display: grid;
@@ -39,6 +42,7 @@ body {
   gap: 48px;
 }
 .column-copy { min-width: 0; }
+.column-copy a { color: inherit; }
 .column-copy p,
 .success p { margin: 0 0 18px; }
 .column-copy h2 { margin: 20px 0 18px; font: 700 15px "Roboto Slab", Georgia, serif; }
@@ -53,10 +57,11 @@ body {
   font: italic 300 clamp(20px, 2vw, 27px)/1.5 "Manrope", Arial, sans-serif;
 }
 .statement { margin: 0 0 65px; }
+.statement, .process { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); }
 .statement .pull-quote { align-self: center; }
 .materials { margin: 0 0 65px; }
 .material-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
-.material-grid img { width: 100%; height: 250px; object-fit: cover; }
+.material-grid img { display: block; width: 100%; height: auto; }
 .caption,
 figcaption { color: #888; font-size: 11px; text-align: center; }
 .caption { max-width: 760px; margin: 12px auto 0; }
@@ -64,18 +69,23 @@ figcaption { color: #888; font-size: 11px; text-align: center; }
 .process .pull-quote { align-self: center; }
 .process-details { align-items: center; margin: 0 0 65px; }
 .detail-images { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-.detail-images img { width: 100%; height: 290px; object-fit: cover; }
+.detail-images img { display: block; width: 100%; height: auto; }
 .concept { margin: 0 0 65px; }
 .page-frame figure { margin: 0; }
-.concept figure > img { width: 100%; max-height: 680px; object-fit: cover; object-position: center 32%; }
-.concept figcaption { margin-top: 6px; font-style: italic; }
+.concept figure > img { display: block; width: 100%; height: auto; }
+.concept figcaption {
+  margin-top: 24px;
+  color: #222;
+  font: italic 300 clamp(20px, 2vw, 27px)/1.5 "Manrope", Arial, sans-serif;
+  text-align: left;
+}
 .concept .column-copy p.pull-quote,
 .solution .column-copy p.pull-quote { margin: 24px 0; }
 .solution { margin: 0 0 65px; }
-.outcome-image img { width: 100%; max-height: 640px; object-fit: cover; }
+.outcome-image img { display: block; width: 100%; height: auto; }
 .outcome-image figcaption { margin: 6px 0 0; }
 .adaptive { margin: 0 0 65px; }
-.adaptive figure > img { display: block; width: 92%; max-height: 570px; margin: 0 auto; object-fit: cover; }
+.adaptive figure > img { display: block; width: 92%; height: auto; margin: 0 auto; }
 .adaptive figcaption { margin: 6px 0 20px; }
 .adaptive .pull-quote,
 .adaptive .column-copy p.pull-quote { margin-bottom: 24px; }
@@ -122,19 +132,15 @@ figcaption { color: #888; font-size: 11px; text-align: center; }
 @media (max-width: 700px) {
   body { font-size: 14px; }
   .page-frame { width: calc(100% - 48px); margin-top: 55px; }
-  .opening { margin-bottom: 45px; }
-  .opening-title { width: 68%; }
-  .seed-marks { right: -45%; width: 125px; height: 100px; }
+  .opening { grid-template-columns: 1fr; gap: 24px; margin-bottom: 45px; }
+  .seed-marks { width: min(250px, 100%); }
   .columns { grid-template-columns: 1fr; gap: 24px; }
+  .statement, .process { grid-template-columns: 1fr; }
   .statement, .materials, .process, .process-details, .concept, .solution,
   .adaptive, .reflection, .success { margin-bottom: 45px; }
-  .material-grid { gap: 8px; }
-  .material-grid img { height: 155px; }
+  .material-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
   .reflection .shadow-image { width: 100%; }
-  .detail-images img { height: 210px; }
-  .concept figure > img { max-height: 480px; }
-  .outcome-image img { max-height: 500px; }
-  .adaptive figure > img { width: 100%; max-height: 480px; }
+  .adaptive figure > img { width: 100%; }
   .center-quote { margin: 40px auto; }
   .page-footer { padding-bottom: 40px; }
 }
