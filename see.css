@@ -85,6 +85,25 @@
 .see-media-placeholder--audio { min-height: 48px; background: #999; color: #fff; }
 .see-media-placeholder--eyes { min-height: 330px; }
 
+.see-concept-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  align-items: start;
+}
+
+.see-concept-gallery img {
+  display: block;
+  width: 100%;
+  height: 180px;
+  background: #f7f7f7;
+  object-fit: contain;
+}
+
+.see-concept-gallery .see-concept-image--tall { height: 230px; }
+.see-concept-gallery .see-concept-image--wide { grid-column: 1 / -1; height: 140px; }
+.see-concept-gallery .see-concept-image--landscape { grid-column: 1 / -1; height: 200px; }
+
 .see-endframe { align-items: center; }
 .see-endframe-quote { padding: 0 4px; }
 .see-inline-quote { margin: 0 0 18px; font-style: italic; }
@@ -154,6 +173,10 @@
   .see-concept-quotes { margin-top: 24px; }
   .see-research-grid { margin-bottom: 45px; }
   .see-audio-pair { grid-template-columns: 1fr; }
+  .see-concept-gallery img { height: 150px; }
+  .see-concept-gallery .see-concept-image--tall { height: 190px; }
+  .see-concept-gallery .see-concept-image--wide { height: 110px; }
+  .see-concept-gallery .see-concept-image--landscape { height: 160px; }
   .see-artist-figure { margin-top: 24px !important; }
   .see-media-placeholder--collage { min-height: 280px; }
   .see-centered-quote { margin-top: 40px !important; }
