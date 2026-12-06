@@ -81,6 +81,8 @@
 .supporting { margin-top: 65px; }
 .supporting ul { padding: 0; list-style: none; }
 .supporting li { margin-bottom: 14px; }
+.supporting a { color: inherit; text-underline-offset: 3px; }
+.supporting a:hover, .supporting a:focus-visible { color: #555; }
 .coming-soon { color: #777; font-weight: 400; }
 .back-to-top { position: fixed; right: 24px; bottom: 24px; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: #e8e8e8; color: #777; font: 26px Arial, sans-serif; text-decoration: none; }
 .back-to-top:hover, .back-to-top:focus-visible { background: #ccc; color: #222; }
