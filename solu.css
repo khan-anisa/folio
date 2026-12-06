@@ -1,0 +1,101 @@
+.solu-page {
+  width: min(1200px, calc(100% - 88px));
+  margin: 85px auto 0;
+  flex: 1;
+  color: #222;
+  font-family: "Roboto Slab", Georgia, serif;
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+.solu-page section { margin-bottom: 65px; }
+.solu-page p { margin: 0 0 18px; }
+.solu-page img { display: block; width: 100%; height: auto; }
+.solu-page figure { margin: 0; }
+.solu-page figcaption { margin-top: 6px; color: #888; font-size: 11px; }
+.solu-page ul { margin: 0 0 20px; padding-left: 22px; }
+.solu-page li { margin-bottom: 8px; }
+
+.solu-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 360px) minmax(0, 280px);
+  gap: 35px;
+  align-items: start;
+}
+
+.solu-name, .solu-hero h1 {
+  font-family: "Manrope", Arial, sans-serif;
+  font-weight: 400;
+}
+
+.solu-name { font-size: 24px; }
+.solu-hero h1 { margin: 22px 0; font-size: clamp(24px, 2.5vw, 32px); line-height: 1.4; }
+.solu-hero .hero-summary { font-size: 13px; font-style: italic; }
+.solu-hero figcaption { text-align: center; }
+
+.section-title {
+  margin: 0 0 22px;
+  color: #56c62b;
+  font: 700 20px "Manrope", Arial, sans-serif;
+}
+.section-title.orange { color: #db851d; }
+
+.solu-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 48px;
+  align-items: start;
+  margin-bottom: 48px;
+}
+
+.pullquote {
+  margin: 0;
+  color: #666;
+  font: italic 300 clamp(20px, 2vw, 27px)/1.5 "Manrope", Arial, sans-serif;
+}
+.pullquote p { margin-bottom: 20px; }
+.solu-grid .pullquote { align-self: center; }
+.solu-grid div > .pullquote { margin: 24px 0; }
+.wide-visual { margin: 36px 0 !important; }
+.visual-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.visual-captions { margin-top: 28px; color: #777; font: italic 300 20px/1.5 "Manrope", Arial, sans-serif; }
+.persona-row { display: grid; grid-template-columns: minmax(0, 36%) 1fr; gap: 28px; align-items: center; margin: 35px 0 55px; }
+.diagram-stack { display: grid; gap: 18px; }
+.black-label { display: table; margin: 0 0 10px; padding: 2px 5px; background: #111; color: #fff; font: italic 700 15px "Manrope", Arial, sans-serif; }
+
+.interaction-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.interaction-cards p { padding: 10px; background: #f3def7; font-size: 12px; }
+.interaction-cards p:nth-child(2) { background: #fff1c8; }
+.interaction-cards p:nth-child(3) { background: #dce1e8; }
+
+.reflection-grid { display: grid; grid-template-columns: minmax(0, 2fr) minmax(220px, 1fr); gap: 70px; }
+.architecture { font-family: "Manrope", Arial, sans-serif; font-size: 12px; }
+.architecture h4 { margin: 10px 0 0; font-style: italic; }
+.architecture ul { margin: 0; }
+.architecture li { margin: 0; }
+.centered-quote { max-width: 860px; margin: 60px auto !important; text-align: center; }
+.future-grid { display: grid; grid-template-columns: minmax(0, 320px) 1fr; gap: 50px; align-items: center; }
+.future-grid h3, .supporting h3 { font-size: 15px; }
+.future-grid p:last-child { margin-top: 45px; }
+.outcome h2 { margin: 0 0 20px; font: 700 20px "Manrope", Arial, sans-serif; }
+.supporting { margin-top: 65px; }
+.supporting ul { padding: 0; list-style: none; }
+.supporting li { margin-bottom: 14px; }
+.coming-soon { color: #777; font-weight: 400; }
+.back-to-top { position: fixed; right: 24px; bottom: 24px; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: #e8e8e8; color: #777; font: 26px Arial, sans-serif; text-decoration: none; }
+.back-to-top:hover, .back-to-top:focus-visible { background: #ccc; color: #222; }
+
+@media (max-width: 700px) {
+  .solu-page { width: calc(100% - 48px); margin-top: 55px; font-size: 14px; }
+  .solu-page section { margin-bottom: 45px; }
+  .solu-hero { grid-template-columns: 1fr; }
+  .solu-hero figure { max-width: 320px; }
+  .solu-grid, .reflection-grid, .future-grid { grid-template-columns: 1fr; gap: 24px; }
+  .solu-grid { margin-bottom: 36px; }
+  .persona-row { grid-template-columns: 1fr; }
+  .persona-row figure, .future-grid img { max-width: 320px; }
+  .visual-captions { font-size: 16px; }
+  .interaction-cards { grid-template-columns: 1fr; }
+  .centered-quote { margin: 40px auto !important; }
+  .supporting { margin-top: 35px; }
+}
