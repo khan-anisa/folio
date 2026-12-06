@@ -3,6 +3,7 @@ html { scroll-behavior: smooth; }
 body {
   margin: 0;
   padding: 0;
+  display: block;
   background: #fff;
   color: #141414;
   font-family: "Roboto Slab", Georgia, serif;
@@ -13,39 +14,10 @@ body {
   width: 100%;
   min-height: 100vh;
   margin: 0 auto;
-  padding: 0 3.1% 46px;
+  padding: 85px 3.1% 46px;
   background: #fff;
 }
-.masthead { position: relative; min-height: 78px; }
-.site-nav {
-  position: absolute;
-  top: 24px;
-  left: 0;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px 18px;
-  max-width: 44%;
-}
-.site-nav a {
-  color: #222;
-  font-size: 9px;
-  font-weight: 500;
-  text-decoration: none;
-}
-.site-nav a:hover,
-.site-nav a:focus-visible,
-.site-nav .active { font-weight: 700; }
-.site-nav .home-link { flex-basis: 100%; }
-.brand {
-  position: absolute;
-  top: 0;
-  left: 50%;
-  display: flex;
-  align-items: center;
-  flex-direction: column;
-  transform: translateX(-50%);
-}
-.brand span { margin-top: 40px; color: #e7e5e4; font-size: 12px; }
+.case-study-nav { font-family: "Manrope", Arial, sans-serif; }
 .opening { position: relative; min-height: 128px; }
 .opening-title { position: relative; width: 58%; padding-top: 13px; }
 .opening-title > p { margin: 0 0 4px; color: #818181; font-size: 25px; line-height: 1.15; }
@@ -153,12 +125,7 @@ figcaption { color: #777; font-size: 9px; line-height: 1.4; text-align: center; 
 }
 
 @media (max-width: 700px) {
-  .page-frame { min-height: 100vh; padding: 0 20px 35px; }
-  .masthead { min-height: 82px; }
-  .site-nav { top: 17px; max-width: 66%; gap: 8px 12px; }
-  .site-nav a { font-size: 8px; }
-  .brand { left: auto; right: 0; transform: none; }
-  .brand span { margin-top: 12px; font-size: 10px; }
+  .page-frame { min-height: 100vh; padding: 55px 20px 35px; }
   .opening { min-height: 145px; }
   .opening-title { width: 68%; }
   .opening-title > p { font-size: 19px; }
