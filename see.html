@@ -10,7 +10,8 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&family=Roboto+Slab:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="case-studies.css?v=case-studies-landing-3" />
-    <link rel="stylesheet" href="see.css?v=see-case-study-4" />
+    <link rel="stylesheet" href="see.css?v=see-case-study-5" />
+    <script src="see.js" defer></script>
   </head>
   <body id="top">
     <header>
@@ -215,15 +216,17 @@
         <div class="see-grid see-reflection-bottom">
           <div class="see-reflection-media">
             <figure>
-              <a class="see-expandable-image" href="assets/see/after-effects-process.png" target="_blank" rel="noopener noreferrer" aria-label="Expand the Adobe After Effects process image; open full-size image">
+              <a class="see-expandable-image" href="assets/see/after-effects-process.png" target="_blank" rel="noopener noreferrer" aria-label="Expand the Adobe After Effects process image">
                 <img src="assets/see/after-effects-process.png" alt="The See motion design project open in Adobe After Effects." loading="lazy" />
+                <span class="see-zoom-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="6" /><path d="M14.5 14.5 20 20M10 7v6M7 10h6" /></svg></span>
                 <span class="see-expandable-image-caption">At first, After Effects seemed overwhelming, but once I learnt the tools, effects, and did some projects in class, working on my final design became a thrilling process and tool for my imagination to become tangible.</span>
               </a>
               <figcaption>Learning Adobe After Effects for this project was both challenging and rewarding.</figcaption>
             </figure>
             <figure>
-              <a class="see-expandable-image" href="assets/see/source-material-research.png" target="_blank" rel="noopener noreferrer" aria-label="Expand the source material research image; open full-size image">
+              <a class="see-expandable-image" href="assets/see/source-material-research.png" target="_blank" rel="noopener noreferrer" aria-label="Expand the source material research image">
                 <img src="assets/see/source-material-research.png" alt="Junji Ito exhibition research showing a gallery of the artist's work." loading="lazy" />
+                <span class="see-zoom-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="6" /><path d="M14.5 14.5 20 20M10 7v6M7 10h6" /></svg></span>
                 <span class="see-expandable-image-caption">Some of Junji Ito’s works and stylizations that inspired my design. Ito is not simply a remarkable artist but I think he is someone I admire, and whose works have really enhanced my design skills.</span>
               </a>
               <figcaption>Studying source material deeply helped translate Ito's artistic logic rather than replicate its form.</figcaption>
@@ -255,6 +258,14 @@
         </figure>
       </section>
     </main>
+
+    <dialog class="see-image-dialog" aria-label="Expanded image" aria-describedby="see-image-dialog-caption">
+      <form method="dialog">
+        <button class="see-image-dialog-close" aria-label="Close expanded image" autofocus>&times;</button>
+      </form>
+      <img class="see-image-dialog-image" alt="" />
+      <p class="see-image-dialog-caption" id="see-image-dialog-caption"></p>
+    </dialog>
 
     <footer class="case-studies-footer">
       Additional works here: <a href="work.html">Folio</a> + <a href="http://anisa.work">Archive</a>
