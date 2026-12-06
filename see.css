@@ -113,6 +113,7 @@
 .see-concept-quotes { margin-top: 35px; }
 .see-research-grid { margin-bottom: 65px; }
 .see-research-grid article > figure { margin-top: 28px; }
+.see-research-grid figure img { display: block; width: 100%; height: auto; }
 .see-resource-link { display: inline-block; margin-top: 14px; font-weight: 700; text-underline-offset: 3px; }
 .see-evolution { align-items: center; }
 .see-visual-direction { align-items: center; }
