@@ -202,7 +202,8 @@
 .see-audio-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 24px 0 32px; }
 .see-sound-reflection { align-items: center; }
 
-.see-outcome-grid { margin-bottom: 35px; }
+.see-outcome-grid { gap: 24px; margin-bottom: 35px; }
+.see-outcome-grid > figure { margin-top: 20px; }
 .see-final-video { max-width: 1100px; margin: 0 auto !important; }
 .see-video-frame { width: 100%; aspect-ratio: 16 / 9; background: #111; }
 .see-video-frame iframe { display: block; width: 100%; height: 100%; border: 0; }
@@ -243,6 +244,7 @@
   .see-process-grid,
   .see-success { grid-template-columns: 1fr; gap: 24px; }
   .see-concept-quotes { margin-top: 24px; }
+  .see-outcome-grid > figure { margin-top: 0; }
   .see-research-grid { margin-bottom: 45px; }
   .see-audio-pair { grid-template-columns: 1fr; }
   .see-artist-figure { margin-top: 24px !important; }
