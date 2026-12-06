@@ -2,21 +2,18 @@
 html { scroll-behavior: smooth; }
 body {
   margin: 0;
-  padding: 2px;
-  background: #e9d8ca;
+  padding: 0;
+  background: #fff;
   color: #141414;
-  font-family: "DM Sans", Arial, sans-serif;
+  font-family: "Roboto Slab", Georgia, serif;
   font-size: 13px;
 }
 .page-frame {
   position: relative;
-  width: min(1200px, 100%);
-  min-height: calc(100vh - 4px);
+  width: 100%;
+  min-height: 100vh;
   margin: 0 auto;
   padding: 0 3.1% 46px;
-  overflow: hidden;
-  border: 1px solid #f0dfd1;
-  border-radius: 32px;
   background: #fff;
 }
 .masthead { position: relative; min-height: 78px; }
@@ -48,8 +45,7 @@ body {
   flex-direction: column;
   transform: translateX(-50%);
 }
-.brand img { width: 46px; height: 60px; object-fit: cover; }
-.brand span { margin-top: 2px; color: #e7e5e4; font-size: 12px; }
+.brand span { margin-top: 40px; color: #e7e5e4; font-size: 12px; }
 .opening { position: relative; min-height: 128px; }
 .opening-title { position: relative; width: 58%; padding-top: 13px; }
 .opening-title > p { margin: 0 0 4px; color: #818181; font-size: 25px; line-height: 1.15; }
@@ -71,7 +67,7 @@ body {
 }
 .column-copy { min-width: 0; }
 .column-copy p,
-.success p { margin: 0 0 15px; font-size: 12px; line-height: 1.48; }
+.success p { margin: 0 0 15px; font-size: 13px; line-height: 1.48; }
 .column-copy h2,
 .success h2 { margin: 0 0 14px; font-size: 16px; font-weight: 700; line-height: 1.3; }
 .column-copy h2:not(:first-child) { margin-top: 20px; font-size: 12px; }
@@ -80,7 +76,8 @@ body {
 .pull-quote {
   margin: 0;
   color: #aaa;
-  font-size: 21px;
+  font-family: "Manrope", Arial, sans-serif;
+  font-size: 24px;
   font-style: italic;
   font-weight: 300;
   line-height: 1.55;
@@ -114,24 +111,25 @@ figcaption { color: #777; font-size: 9px; line-height: 1.4; text-align: center; 
   max-width: 850px;
   margin: 24px auto 40px;
   color: #aaa;
-  font-size: 21px;
+  font-family: "Manrope", Arial, sans-serif;
+  font-size: 24px;
   font-style: italic;
   font-weight: 300;
   line-height: 1.5;
   text-align: center;
 }
-.reflection { grid-template-columns: 1fr 1fr; gap: 6%; margin: 0 1% 48px; }
+.reflection { grid-template-columns: minmax(0, 1fr) minmax(0, .84fr); grid-auto-flow: row; gap: 6%; row-gap: 22px; margin: 0 1% 48px; }
+.reflection-quote { align-self: center; }
+.reflection-future { align-self: start; }
+.reflection .shadow-image { align-self: center; width: 84%; margin: 0 auto; }
 .reflection .pull-quote { margin-bottom: 22px; }
 .shadow-image { width: 84%; margin: 20px auto; }
 .shadow-image img { width: 100%; }
 .documentation { margin-top: 25px !important; color: #555; font-size: 11px !important; font-weight: 700; line-height: 2 !important; }
-.documentation span { color: #222; text-decoration: underline; text-underline-offset: 2px; }
+.documentation a { color: #222; text-decoration: underline; text-underline-offset: 2px; }
 .success { grid-template-columns: 1.3fr .7fr; align-items: start; gap: 7%; margin: 0 1% 48px; }
 .success h2 { margin-bottom: 15px; font-size: 17px; }
-.success p { font-size: 12px; }
-.feedback { align-self: center; padding-left: 14px; color: #555; }
-.feedback p:first-child { color: #888; font-size: 10px; }
-.feedback p:last-child { font-size: 11px; }
+.success p { font-size: 13px; }
 .page-footer { position: relative; padding: 15px 20px 0; color: #555; text-align: center; }
 .page-footer p { margin: 0 0 48px; font-size: 9px; }
 .page-footer p + p { color: #999; font-size: 9px; }
@@ -140,9 +138,10 @@ figcaption { color: #777; font-size: 9px; line-height: 1.4; text-align: center; 
 .page-footer a:hover,
 .page-footer a:focus-visible { text-decoration: underline; }
 .back-top {
-  position: absolute;
-  right: 3px;
-  bottom: 0;
+  position: fixed;
+  z-index: 5;
+  right: 26px;
+  bottom: 26px;
   width: 40px;
   height: 40px;
   display: grid;
@@ -154,13 +153,12 @@ figcaption { color: #777; font-size: 9px; line-height: 1.4; text-align: center; 
 }
 
 @media (max-width: 700px) {
-  .page-frame { padding: 0 20px 35px; border-radius: 23px; }
+  .page-frame { min-height: 100vh; padding: 0 20px 35px; }
   .masthead { min-height: 82px; }
   .site-nav { top: 17px; max-width: 66%; gap: 8px 12px; }
   .site-nav a { font-size: 8px; }
   .brand { left: auto; right: 0; transform: none; }
-  .brand img { width: 38px; height: 49px; }
-  .brand span { font-size: 10px; }
+  .brand span { margin-top: 12px; font-size: 10px; }
   .opening { min-height: 145px; }
   .opening-title { width: 68%; }
   .opening-title > p { font-size: 19px; }
@@ -168,7 +166,7 @@ figcaption { color: #777; font-size: 9px; line-height: 1.4; text-align: center; 
   .opening-title em { font-size: 9px; }
   .seed-marks { right: -45%; width: 125px; height: 100px; }
   .columns { grid-template-columns: 1fr; gap: 14px; }
-  .column-copy p, .success p { font-size: 11px; }
+  .column-copy p, .success p { font-size: 12px; }
   .column-copy h2, .success h2 { font-size: 14px; }
   .pull-quote, .center-quote { font-size: 17px; }
   .statement { margin-bottom: 28px; }
@@ -179,6 +177,8 @@ figcaption { color: #777; font-size: 9px; line-height: 1.4; text-align: center; 
   .caption { font-size: 8px; }
   .process, .process-details, .concept, .solution, .adaptive, .reflection, .success { margin-right: 0; margin-left: 0; }
   .process-details, .concept, .solution, .adaptive, .reflection, .success { grid-template-columns: 1fr; }
+  .reflection { row-gap: 16px; }
+  .reflection .shadow-image { width: 100%; }
   .process { margin-bottom: 30px; }
   .process-details { margin-bottom: 36px; }
   .detail-images img { height: 210px; }
@@ -187,6 +187,6 @@ figcaption { color: #777; font-size: 9px; line-height: 1.4; text-align: center; 
   .adaptive figure > img { width: 100%; max-height: 480px; }
   .center-quote { margin: 25px 0 34px; }
   .shadow-image { width: 100%; }
-  .feedback { padding-left: 0; }
+  .back-top { right: 16px; bottom: 16px; }
   .page-footer { padding-right: 0; padding-left: 0; }
 }
