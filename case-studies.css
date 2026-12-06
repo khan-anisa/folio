@@ -28,8 +28,6 @@ body {
 }
 
 .case-study-nav .home-link {
-  display: inline-block;
-  margin-top: 8px;
   color: #777;
 }
 
@@ -69,6 +67,7 @@ body {
 }
 
 .credentials-button {
+  display: inline-block;
   margin-top: 36px;
   padding: 6px 12px;
   border: 0;
@@ -78,6 +77,12 @@ body {
   font-family: "Roboto Slab", Georgia, serif;
   font-size: 17px;
   font-weight: 700;
+  text-decoration: none;
+}
+
+.credentials-button:hover,
+.credentials-button:focus-visible {
+  background: #888;
 }
 
 .case-studies-footer {
