@@ -19,6 +19,34 @@ body {
   font-size: 13px;
 }
 
+.site-header {
+  position: relative;
+  z-index: 4;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  padding: 0 2.7%;
+  background: rgba(255, 255, 255, .96);
+}
+
+.main-nav {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.main-nav a {
+  color: #555;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.main-nav a:hover,
+.main-nav a:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
 .landing {
   position: relative;
   min-height: 100vh;
