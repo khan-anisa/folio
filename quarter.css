@@ -36,20 +36,18 @@ body {
 .quarter-nav .active { font-weight: 700; }
 
 .quarter-nav .quarter-home {
-  flex-basis: 100%;
-  margin-top: -1px;
   color: #666;
 }
 
 .quarter-page {
   width: min(1380px, 93.6%);
-  margin: 49px auto 0;
+  margin: 67px auto 0;
 }
 
 .quarter-intro { max-width: 420px; }
 
 .quarter-intro h1 {
-  margin: 0 0 7px;
+  margin: 0 0 15px;
   font-size: 24px;
   font-weight: 700;
   line-height: 1.1;
@@ -64,9 +62,10 @@ body {
 
 .quarter-deck {
   max-width: 290px;
-  margin: 16px 0 17px;
+  margin: 26px 0 17px;
+  font-family: "Roboto Slab", Georgia, serif;
   font-size: 10px;
-  line-height: 1.6;
+  line-height: 1.8;
 }
 
 .media-placeholder {
@@ -105,7 +104,7 @@ body {
 
 .quarter-elements {
   display: grid;
-  grid-template-columns: .48fr 1.08fr 1fr 1fr;
+  grid-template-columns: .5fr 1.1fr 1fr .87fr;
   gap: 5px;
   margin-bottom: 30px;
 }
@@ -130,8 +129,9 @@ body {
 
 .quarter-copy p {
   margin: 0 0 13px;
-  font-size: 11px;
-  line-height: 1.33;
+  font-family: "Roboto Slab", Georgia, serif;
+  font-size: clamp(11px, 1.15vw, 15px);
+  line-height: 1.45;
 }
 
 .quarter-copy h3 {
@@ -150,7 +150,7 @@ body {
 .process-heading,
 .solution-heading { color: #32c400; }
 .problem-section .quarter-copy h3 { margin-top: 16px; }
-.problem-section .quarter-copy .indented-heading { margin-left: 9px; }
+.problem-section .quarter-copy .indented-heading { margin-left: 0; }
 
 .quarter-quote {
   align-self: start;
@@ -172,6 +172,7 @@ body {
 .process-section .large-quote { margin-top: 20px; }
 
 .large-quote {
+  font-family: "Roboto Condensed", "Arial Narrow", Arial, sans-serif !important;
   font-size: clamp(17px, 2vw, 25px) !important;
   font-style: italic;
   font-weight: 300;
@@ -204,7 +205,7 @@ body {
 .solution-section .quarter-copy h3 { margin-top: 0; }
 
 .video-placeholder {
-  width: min(402px, 58%);
+  width: min(47%, 640px);
   margin: 28px auto 40px;
   text-align: center;
 }
@@ -237,10 +238,15 @@ body {
 .video-placeholder figcaption {
   margin-top: 5px;
   color: #666;
+  font-family: "Roboto Slab", Georgia, serif;
   font-size: 9px;
 }
 
-.feature-section { align-items: center; }
+.feature-section {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: 2%;
+}
 .feature-section .quarter-copy h3 { margin-top: 0; font-weight: 400; }
 
 .media-grid {
@@ -274,15 +280,27 @@ body {
   object-fit: cover;
 }
 
-.technical-section { align-items: end; }
-.technical-still { margin-bottom: 20px; }
+.technical-section {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-areas: "still flames" "technical sound" "anagram images";
+  align-items: start;
+  gap: 28px 2%;
+}
+.technical-still { grid-area: still; }
+.flames-quote { grid-area: flames; }
+.technical-copy { grid-area: technical; }
+.sound-quote { grid-area: sound; }
+.anagram-copy { grid-area: anagram; }
+.anagram-stills { grid-area: images; }
+.technical-section > .large-quote { margin: 0; }
 .technical-section ul {
   margin: 0 0 12px;
   padding-left: 15px;
-  font-size: 11px;
+  font-family: "Roboto Slab", Georgia, serif;
+  font-size: clamp(11px, 1.15vw, 15px);
   line-height: 1.6;
 }
-.technical-section .recurring-title { margin-top: 35px; }
+.technical-section .recurring-title { margin-top: 0; }
 
 .book-placeholder {
   min-height: 190px;
@@ -300,17 +318,32 @@ body {
   object-fit: contain;
 }
 
-.influences-section { margin-top: 50px; }
+.influences-section {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: 2%;
+  margin-top: 50px;
+}
 .influences-section .quarter-copy h3 { margin-top: 0; font-weight: 400; }
-.reflection-section { margin-top: 100px; }
+.reflection-section {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2%;
+  margin-top: 100px;
+}
 .reflection-section .quarter-quote { padding-top: 50px; }
 
-.success-section { align-items: start; margin-top: 50px; }
+.success-section {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 2%;
+  margin-top: 50px;
+}
 .success-section .quarter-copy h2 { margin-bottom: 16px; }
 .success-section .large-quote { margin-top: 14px; }
 .final-video { width: 100%; margin: 0 0 25px; }
 .resource-note {
   color: #666;
+  font-family: "Roboto Slab", Georgia, serif;
   font-size: 9px;
   line-height: 1.4;
 }
@@ -321,6 +354,7 @@ body {
   padding: 0;
   list-style: none;
   font-size: 10px;
+  font-family: "Roboto Slab", Georgia, serif;
   font-weight: 700;
   text-decoration: underline;
 }
@@ -339,7 +373,8 @@ body {
 .quarter-footer p { margin: 0; }
 .quarter-footer a { color: inherit; }
 .back-to-top {
-  position: absolute;
+  position: fixed;
+  z-index: 1;
   right: 3.2%;
   bottom: 20px;
   display: grid;
@@ -353,15 +388,13 @@ body {
 }
 
 @media (min-width: 1100px) {
-  .quarter-copy p,
-  .technical-section ul { font-size: 13px; }
   .quarter-copy h3 { font-size: 13px; }
   .quarter-nav a { font-size: 12px; }
 }
 
 @media (max-width: 680px) {
   .quarter-header { min-height: 90px; padding: 20px 4% 0; }
-  .quarter-nav { width: calc(100% - 70px); gap: 7px 13px; }
+  .quarter-nav { width: 100%; gap: 7px 13px; }
   .quarter-nav a { font-size: 9px; }
   .quarter-page { width: 92%; margin-top: 35px; }
   .quarter-intro h1 { font-size: 22px; }
@@ -372,6 +405,7 @@ body {
   .element-fire,
   .element-air { height: 110px; }
   .two-column { grid-template-columns: 1fr; gap: 16px; }
+  .technical-section { grid-template-areas: "still" "flames" "technical" "sound" "anagram" "images"; }
   .quarter-section { margin-bottom: 38px; }
   .quarter-copy p { font-size: 11px; }
   .quarter-quote { font-size: 19px; }
