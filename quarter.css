@@ -93,22 +93,9 @@ body {
   background: linear-gradient(135deg, #c2d6d1, #747f79 48%, #ddd9d2);
 }
 
-.element-water {
-  background: repeating-linear-gradient(175deg, #9aa8a6 0 2px, #d0d5d2 3px 5px, #657580 6px 7px);
-}
-
-.element-earth {
-  background: linear-gradient(155deg, #b8c76e, #527539 42%, #8da351 60%, #334f2e);
-}
-
-.element-fire,
 .still-flames {
   color: #f3c7a6;
   background: radial-gradient(ellipse at 60% 100%, #fa5c0b 0, #b82a08 25%, #24100d 68%, #070707 100%);
-}
-
-.element-air {
-  background: radial-gradient(ellipse, #dfd1a8, #bbaa83 45%, #f0e2c9 80%);
 }
 
 .element-water,
