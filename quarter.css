@@ -126,6 +126,7 @@ body {
 .quarter-section { margin: 0 0 52px; }
 
 .quarter-copy { min-width: 0; }
+.quarter-copy a { color: inherit; }
 
 .quarter-copy p {
   margin: 0 0 13px;
