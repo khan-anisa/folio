@@ -323,6 +323,7 @@ body {
   font-weight: 700;
   text-decoration: underline;
 }
+.quarter-resources a { color: inherit; }
 
 .quarter-footer {
   position: relative;
