@@ -130,12 +130,6 @@ body {
   height: 100%;
   object-fit: cover;
 }
-.quarter-elements .element-air img {
-  object-position: center top;
-  transform: scale(1.7);
-  transform-origin: center top;
-}
-
 .two-column {
   display: grid;
   grid-template-columns: minmax(0, 1.55fr) minmax(0, .95fr);
