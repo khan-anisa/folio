@@ -41,15 +41,6 @@ body {
   color: #666;
 }
 
-.quarter-portrait {
-  position: absolute;
-  top: 0;
-  left: 50%;
-  width: 58px;
-  height: 77px;
-  transform: translateX(-50%);
-}
-
 .quarter-page {
   width: min(1380px, 93.6%);
   margin: 49px auto 0;
@@ -98,7 +89,6 @@ body {
   pointer-events: none;
 }
 
-.quarter-portrait,
 .still-rowing {
   background: linear-gradient(135deg, #c2d6d1, #747f79 48%, #ddd9d2);
 }
@@ -213,6 +203,7 @@ body {
 }
 
 .media-stack .media-placeholder { aspect-ratio: 1.58; }
+.media-stack img { display: block; width: 100%; height: auto; }
 .still-chemical {
   color: #edf5b8;
   background: radial-gradient(ellipse at 50% 30%, #e8f4b2, #a4ca8e 43%, #d8e6d3 100%);
@@ -362,7 +353,6 @@ body {
   .quarter-header { min-height: 90px; padding: 20px 4% 0; }
   .quarter-nav { width: calc(100% - 70px); gap: 7px 13px; }
   .quarter-nav a { font-size: 9px; }
-  .quarter-portrait { left: auto; right: 4%; width: 45px; height: 60px; transform: none; }
   .quarter-page { width: 92%; margin-top: 35px; }
   .quarter-intro h1 { font-size: 22px; }
   .quarter-subtitle { font-size: 20px; }
