@@ -221,6 +221,12 @@ body {
   text-align: center;
 }
 
+.quarter-video-thumbnail {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
 .video-poster {
   width: 100%;
   aspect-ratio: 16 / 9;
