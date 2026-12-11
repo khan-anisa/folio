@@ -251,7 +251,8 @@ body {
 
 .media-grid .media-placeholder { aspect-ratio: 1.56; }
 .chemical-stills img,
-.anagram-stills img {
+.anagram-stills img,
+.ultraviolet-stills img {
   display: block;
   width: 100%;
   aspect-ratio: 16 / 9;
