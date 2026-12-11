@@ -262,6 +262,12 @@ body {
 }
 
 .media-grid .media-placeholder { aspect-ratio: 1.56; }
+.chemical-stills img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
 .feature-section .media-stack .media-placeholder { aspect-ratio: 1.5; }
 .large-still { min-height: 250px; }
 .quarter-filmstrip {
