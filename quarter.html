@@ -9,7 +9,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,300;0,400;0,700;1,300&family=Roboto+Slab:wght@400;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="quarter.css?v=quarter-film-1" />
+    <link rel="stylesheet" href="quarter.css?v=quarter-film-2" />
   </head>
   <body id="top">
     <header class="quarter-header">
@@ -221,7 +221,14 @@
         </div>
         <div>
           <figure class="video-placeholder final-video">
-            <img class="quarter-video-thumbnail" src="assets/quarter/behind-the-scenes-thumbnail.png" alt="Behind the scenes video thumbnail showing a man smiling" loading="lazy" />
+            <div class="quarter-video">
+              <iframe src="https://drive.google.com/file/d/1XlwuzskLiQSylddlWcn2z9Hpe8rQiouU/preview" title="Quarter behind the scenes video" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+              <button class="quarter-video-poster" type="button" aria-label="Play Quarter behind the scenes video" hidden>
+                <img src="assets/quarter/behind-the-scenes-thumbnail.png" alt="" />
+                <span class="quarter-video-play" aria-hidden="true">▶</span>
+              </button>
+              <button class="quarter-video-back" type="button" hidden>← Back to project</button>
+            </div>
             <figcaption>A behind the scenes of “Quarter” shows the interactions, iterations, autonomy and spontaneity of acting and directing the narrative.</figcaption>
           </figure>
           <p class="resource-note">All supportive documents include Screenplay, dialogue, VO that were improvised during filming and even in the translations post filming</p>
@@ -242,34 +249,35 @@
       <a class="back-to-top" href="#top" aria-label="Back to top">↑</a>
     </footer>
     <script>
-      const quarterVideo = document.querySelector(".quarter-video");
-      const quarterFrame = quarterVideo.querySelector("iframe");
-      const quarterPoster = quarterVideo.querySelector(".quarter-video-poster");
-      const quarterImage = quarterPoster.querySelector("img");
-      const quarterBack = quarterVideo.querySelector(".quarter-video-back");
-      const quarterVideoUrl = quarterFrame.src;
+      document.querySelectorAll(".quarter-video").forEach((video) => {
+        const frame = video.querySelector("iframe");
+        const poster = video.querySelector(".quarter-video-poster");
+        const image = poster.querySelector("img");
+        const back = video.querySelector(".quarter-video-back");
+        const videoUrl = frame.src;
 
-      const showQuarterPoster = () => {
-        quarterPoster.hidden = false;
-        quarterFrame.tabIndex = -1;
-      };
+        const showPoster = () => {
+          poster.hidden = false;
+          frame.tabIndex = -1;
+        };
 
-      quarterImage.addEventListener("load", showQuarterPoster);
-      if (quarterImage.complete && quarterImage.naturalWidth) showQuarterPoster();
+        image.addEventListener("load", showPoster);
+        if (image.complete && image.naturalWidth) showPoster();
 
-      quarterPoster.addEventListener("click", () => {
-        quarterPoster.hidden = true;
-        quarterBack.hidden = false;
-        quarterFrame.removeAttribute("tabindex");
-        quarterFrame.src = `${quarterVideoUrl}?autoplay=1`;
-        quarterFrame.focus();
-      });
+        poster.addEventListener("click", () => {
+          poster.hidden = true;
+          back.hidden = false;
+          frame.removeAttribute("tabindex");
+          frame.src = `${videoUrl}?autoplay=1`;
+          frame.focus();
+        });
 
-      quarterBack.addEventListener("click", () => {
-        quarterFrame.src = quarterVideoUrl;
-        quarterBack.hidden = true;
-        showQuarterPoster();
-        quarterPoster.focus();
+        back.addEventListener("click", () => {
+          frame.src = videoUrl;
+          back.hidden = true;
+          showPoster();
+          poster.focus();
+        });
       });
     </script>
   </body>
