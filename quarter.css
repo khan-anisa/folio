@@ -259,21 +259,7 @@ body {
   transform: translate(-50%, -50%);
 }
 
-.quarter-video-back {
-  position: absolute;
-  top: 16px;
-  left: 16px;
-  padding: 9px 14px;
-  border: 0;
-  border-radius: 999px;
-  background: #39ff14;
-  color: #000;
-  font: inherit;
-  cursor: pointer;
-}
-
-.quarter-video-poster[hidden],
-.quarter-video-back[hidden] { display: none; }
+.quarter-video-poster[hidden] { display: none; }
 
 .quarter-video-poster:hover .quarter-video-play,
 .quarter-video-poster:focus-visible .quarter-video-play {
@@ -281,14 +267,7 @@ body {
   color: #000;
 }
 
-.quarter-video-back:hover,
-.quarter-video-back:focus-visible {
-  background: #000;
-  color: #39ff14;
-}
-
-.quarter-video-poster:focus-visible,
-.quarter-video-back:focus-visible {
+.quarter-video-poster:focus-visible {
   outline: 3px solid #39ff14;
   outline-offset: -3px;
 }
