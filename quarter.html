@@ -9,7 +9,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,300;0,400;0,700;1,300&family=Roboto+Slab:wght@400;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="quarter.css?v=quarter-film-2" />
+    <link rel="stylesheet" href="quarter.css?v=quarter-film-3" />
   </head>
   <body id="top">
     <header class="quarter-header">
@@ -96,7 +96,6 @@
             <img src="assets/quarter/quarter-video-thumbnail.png" alt="" />
             <span class="quarter-video-play" aria-hidden="true">▶</span>
           </button>
-          <button class="quarter-video-back" type="button" hidden>← Back to project</button>
         </div>
         <figcaption>The film ‘Quarter’ - can also be viewed in higher resolution upon request.</figcaption>
       </figure>
@@ -227,7 +226,6 @@
                 <img src="assets/quarter/behind-the-scenes-thumbnail.png" alt="" />
                 <span class="quarter-video-play" aria-hidden="true">▶</span>
               </button>
-              <button class="quarter-video-back" type="button" hidden>← Back to project</button>
             </div>
             <figcaption>A behind the scenes of “Quarter” shows the interactions, iterations, autonomy and spontaneity of acting and directing the narrative.</figcaption>
           </figure>
@@ -253,7 +251,6 @@
         const frame = video.querySelector("iframe");
         const poster = video.querySelector(".quarter-video-poster");
         const image = poster.querySelector("img");
-        const back = video.querySelector(".quarter-video-back");
         const videoUrl = frame.src;
 
         const showPoster = () => {
@@ -266,18 +263,11 @@
 
         poster.addEventListener("click", () => {
           poster.hidden = true;
-          back.hidden = false;
           frame.removeAttribute("tabindex");
           frame.src = `${videoUrl}?autoplay=1`;
           frame.focus();
         });
 
-        back.addEventListener("click", () => {
-          frame.src = videoUrl;
-          back.hidden = true;
-          showPoster();
-          poster.focus();
-        });
       });
     </script>
   </body>
