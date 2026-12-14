@@ -42,41 +42,33 @@ document.querySelectorAll(".see-video-frame").forEach((video) => {
 document.querySelectorAll(".see-audio-player").forEach((player) => {
   const audio = player.querySelector("audio");
   const controls = player.querySelector(".see-audio-controls");
-  const toggle = controls.querySelector('[data-action="toggle"]');
+  const mute = controls.querySelector('[data-action="mute"]');
   const down = controls.querySelector('[data-action="down"]');
   const up = controls.querySelector('[data-action="up"]');
   const output = controls.querySelector("output");
   const error = player.querySelector(".see-audio-error");
-  const label = audio.getAttribute("aria-label");
-
-  const updatePlayback = () => {
-    toggle.setAttribute("aria-label", `${audio.paused ? "Play" : "Pause"} ${label}`);
-    toggle.setAttribute("aria-pressed", String(!audio.paused));
-  };
   const updateVolume = () => {
-    output.textContent = `${Math.round(audio.volume * 100)}%`;
+    mute.setAttribute("aria-pressed", String(audio.muted));
+    output.textContent = audio.muted ? "Muted" : `${Math.round(audio.volume * 100)}%`;
   };
   const changeVolume = (amount) => {
     audio.volume = Math.max(0, Math.min(1, Math.round((audio.volume + amount) * 10) / 10));
   };
 
-  toggle.addEventListener("click", () => {
-    if (!audio.paused) {
-      audio.pause();
-      return;
-    }
-    error.hidden = true;
-    audio.play().catch((reason) => {
-      if (reason.name !== "AbortError") error.hidden = false;
-    });
-  });
+  mute.addEventListener("click", () => { audio.muted = true; });
   down.addEventListener("click", () => changeVolume(-0.1));
-  up.addEventListener("click", () => changeVolume(0.1));
-  audio.addEventListener("play", updatePlayback);
-  audio.addEventListener("pause", updatePlayback);
+  up.addEventListener("click", () => {
+    changeVolume(0.1);
+    audio.muted = false;
+    if (audio.paused) {
+      error.hidden = true;
+      audio.play().catch((reason) => {
+        if (reason.name !== "AbortError") error.hidden = false;
+      });
+    }
+  });
   audio.addEventListener("volumechange", updateVolume);
   audio.addEventListener("error", () => { error.hidden = false; });
-  updatePlayback();
   updateVolume();
   audio.hidden = true;
   controls.hidden = false;

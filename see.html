@@ -11,7 +11,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&family=Roboto+Slab:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="case-studies.css?v=case-studies-landing-3" />
     <link rel="stylesheet" href="see.css?v=see-case-study-11" />
-    <script src="see.js?v=6" defer></script>
+    <script src="see.js?v=7" defer></script>
   </head>
   <body id="top">
     <header>
@@ -180,9 +180,9 @@
             <div class="see-audio-player">
               <audio controls preload="none" src="assets/see/scary-violin.mp3" aria-label="First audio clip: violin"></audio>
               <div class="see-audio-controls" role="group" aria-label="Violin audio controls" hidden>
-                <button type="button" data-action="toggle" aria-label="Play violin audio"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 11h6l9-7v24l-9-7H3z" fill="currentColor"/><path d="m22 12 7 8m0-8-7 8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></button>
+                <button type="button" data-action="mute" aria-label="Mute violin audio" aria-pressed="false"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 11h6l9-7v24l-9-7H3z" fill="currentColor"/><path d="m22 12 7 8m0-8-7 8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></button>
                 <button type="button" data-action="down" aria-label="Decrease violin audio volume"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 11h6l9-7v24l-9-7H3z" fill="currentColor"/><path d="M22 11c3 2 3 8 0 10" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></button>
-                <button type="button" data-action="up" aria-label="Increase violin audio volume"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 11h6l9-7v24l-9-7H3z" fill="currentColor"/><path d="M22 11c3 2 3 8 0 10m3-14c5 4 5 14 0 18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></button>
+                <button type="button" data-action="up" aria-label="Play or increase violin audio volume"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 11h6l9-7v24l-9-7H3z" fill="currentColor"/><path d="M22 11c3 2 3 8 0 10m3-14c5 4 5 14 0 18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></button>
                 <output aria-label="Violin audio volume">100%</output>
               </div>
               <p class="see-audio-error" role="alert" hidden>Unable to play this audio clip.</p>
@@ -193,9 +193,9 @@
             <div class="see-audio-player">
               <audio controls preload="none" src="assets/see/jump-scare.wav" aria-label="Second audio clip: jump scare"></audio>
               <div class="see-audio-controls" role="group" aria-label="Jump scare audio controls" hidden>
-                <button type="button" data-action="toggle" aria-label="Play jump scare audio"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 11h6l9-7v24l-9-7H3z" fill="currentColor"/><path d="m22 12 7 8m0-8-7 8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></button>
+                <button type="button" data-action="mute" aria-label="Mute jump scare audio" aria-pressed="false"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 11h6l9-7v24l-9-7H3z" fill="currentColor"/><path d="m22 12 7 8m0-8-7 8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></button>
                 <button type="button" data-action="down" aria-label="Decrease jump scare audio volume"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 11h6l9-7v24l-9-7H3z" fill="currentColor"/><path d="M22 11c3 2 3 8 0 10" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></button>
-                <button type="button" data-action="up" aria-label="Increase jump scare audio volume"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 11h6l9-7v24l-9-7H3z" fill="currentColor"/><path d="M22 11c3 2 3 8 0 10m3-14c5 4 5 14 0 18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></button>
+                <button type="button" data-action="up" aria-label="Play or increase jump scare audio volume"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 11h6l9-7v24l-9-7H3z" fill="currentColor"/><path d="M22 11c3 2 3 8 0 10m3-14c5 4 5 14 0 18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></button>
                 <output aria-label="Jump scare audio volume">100%</output>
               </div>
               <p class="see-audio-error" role="alert" hidden>Unable to play this audio clip.</p>
