@@ -10,8 +10,8 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&family=Roboto+Slab:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="case-studies.css?v=case-studies-landing-3" />
-    <link rel="stylesheet" href="see.css?v=see-case-study-10" />
-    <script src="see.js?v=4" defer></script>
+    <link rel="stylesheet" href="see.css?v=see-case-study-11" />
+    <script src="see.js?v=5" defer></script>
   </head>
   <body id="top">
     <header>
@@ -177,20 +177,30 @@
         </div>
         <div class="see-audio-pair">
           <figure>
-            <div class="see-video-frame see-audio-frame">
-              <iframe src="https://drive.google.com/file/d/1rD61MVMu4v-cSL5oWfMbjPKGIU-eXQOc/preview" title="See first audio clip" loading="lazy" allow="autoplay"></iframe>
-              <button class="see-video-poster" type="button" aria-label="Play See first audio clip" hidden>
-                <span class="see-video-play" aria-hidden="true">▶</span>
-              </button>
+            <div class="see-audio-player">
+              <audio controls preload="none" src="assets/see/scary-violin.mp3" aria-label="First audio clip: violin"></audio>
+              <div class="see-audio-controls" role="group" aria-label="Violin audio controls" hidden>
+                <button type="button" data-action="play" aria-label="Play violin audio"><span aria-hidden="true">▶</span></button>
+                <button type="button" data-action="mute" aria-label="Mute violin audio" aria-pressed="false"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 11h6l9-7v24l-9-7H3z" fill="currentColor"/><path d="m22 12 7 8m0-8-7 8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></button>
+                <button type="button" data-action="down" aria-label="Decrease violin audio volume"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 11h6l9-7v24l-9-7H3z" fill="currentColor"/><path d="M22 11c3 2 3 8 0 10" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></button>
+                <button type="button" data-action="up" aria-label="Increase violin audio volume"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 11h6l9-7v24l-9-7H3z" fill="currentColor"/><path d="M22 11c3 2 3 8 0 10m3-14c5 4 5 14 0 18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></button>
+                <output aria-label="Violin audio volume">100%</output>
+              </div>
+              <p class="see-audio-error" role="alert" hidden>Unable to play this audio clip.</p>
             </div>
             <figcaption>The violin is my favorite music instrument, and I find it to be both intense and on the lines of mystery and tension.</figcaption>
           </figure>
           <figure>
-            <div class="see-video-frame see-audio-frame">
-              <iframe src="https://drive.google.com/file/d/1hp5hkKqSSogmcf4vPA4tkUztaq-gCZ-f/preview" title="See second audio clip" loading="lazy" allow="autoplay"></iframe>
-              <button class="see-video-poster" type="button" aria-label="Play See second audio clip" hidden>
-                <span class="see-video-play" aria-hidden="true">▶</span>
-              </button>
+            <div class="see-audio-player">
+              <audio controls preload="none" src="assets/see/jump-scare.wav" aria-label="Second audio clip: jump scare"></audio>
+              <div class="see-audio-controls" role="group" aria-label="Jump scare audio controls" hidden>
+                <button type="button" data-action="play" aria-label="Play jump scare audio"><span aria-hidden="true">▶</span></button>
+                <button type="button" data-action="mute" aria-label="Mute jump scare audio" aria-pressed="false"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 11h6l9-7v24l-9-7H3z" fill="currentColor"/><path d="m22 12 7 8m0-8-7 8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></button>
+                <button type="button" data-action="down" aria-label="Decrease jump scare audio volume"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 11h6l9-7v24l-9-7H3z" fill="currentColor"/><path d="M22 11c3 2 3 8 0 10" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></button>
+                <button type="button" data-action="up" aria-label="Increase jump scare audio volume"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 11h6l9-7v24l-9-7H3z" fill="currentColor"/><path d="M22 11c3 2 3 8 0 10m3-14c5 4 5 14 0 18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></button>
+                <output aria-label="Jump scare audio volume">100%</output>
+              </div>
+              <p class="see-audio-error" role="alert" hidden>Unable to play this audio clip.</p>
             </div>
             <figcaption>I used music as a guide for the narrative, then manipulated and synthesized the sound in After Effects.</figcaption>
           </figure>
