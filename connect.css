@@ -1,0 +1,75 @@
+.case-study-nav [aria-current="page"] { font-weight: 700; }
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.connect-page { flex: 1; }
+.connect-social {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin: 110px 48px 0;
+}
+.connect-social a { display: grid; width: 28px; height: 28px; place-items: center; color: #222; }
+.connect-social svg { display: block; width: 22px; max-height: 22px; fill: currentColor; }
+.connect-social a:hover,
+.connect-social a:focus-visible { color: #65c832; }
+.connect-social a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+
+.connect-form {
+  display: grid;
+  gap: 30px;
+  width: min(600px, calc(100% - 48px));
+  margin: 56px auto 0;
+  font-family: "Roboto Slab", Georgia, serif;
+}
+.connect-form input,
+.connect-form textarea {
+  width: 100%;
+  padding: 13px 10px;
+  border: 1px solid #d5d5d5;
+  border-radius: 3px;
+  background: #fff;
+  color: #222;
+  font: 14px "Roboto Slab", Georgia, serif;
+}
+.connect-form input::placeholder,
+.connect-form textarea::placeholder { color: #888; opacity: 1; }
+.connect-form textarea { min-height: 132px; resize: vertical; }
+.connect-form button {
+  justify-self: start;
+  padding: 5px 10px;
+  border: 0;
+  border-radius: 3px;
+  background: #222;
+  color: #fff;
+  font: 700 14px "Roboto Slab", Georgia, serif;
+  cursor: pointer;
+}
+.connect-form button:hover,
+.connect-form button:focus-visible { background: #65c832; color: #111; }
+.connect-form button:focus-visible { outline: 2px solid #111; outline-offset: 3px; }
+.connect-help { margin: -20px 0 0; color: #666; font-size: 12px; line-height: 1.5; }
+.connect-back-to-top {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  color: #888;
+  font: 32px Arial, sans-serif;
+  text-decoration: none;
+}
+
+@media (max-width: 700px) {
+  .connect-social { margin: 65px 24px 0; }
+  .connect-form { margin-top: 40px; gap: 22px; }
+  .connect-help { margin-top: -12px; }
+  .connect-back-to-top { right: 16px; bottom: 16px; }
+}
