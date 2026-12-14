@@ -98,6 +98,8 @@ body {
   text-decoration: none;
 }
 
+.case-studies-footer .copyright { margin: 0 0 18px; }
+
 @media (max-width: 700px) {
   .case-study-nav {
     padding: 28px 24px 0;

@@ -424,10 +424,12 @@ body {
   place-items: center;
   padding: 25px 20px;
   color: #777;
+  font-family: "Roboto Slab", Georgia, serif;
   font-size: 14px;
 }
 
 .quarter-footer p { margin: 0; }
+.quarter-footer .copyright { margin-bottom: 18px; }
 .quarter-footer a { color: inherit; }
 .back-to-top {
   position: fixed;
