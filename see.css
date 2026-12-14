@@ -198,6 +198,39 @@
 .see-music-statement p:last-child { margin-bottom: 0; }
 .see-sound .see-section-title { margin-bottom: 18px; }
 .see-audio-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 24px 0 32px; }
+.see-audio-player audio { display: block; width: 100%; }
+.see-audio-player audio[hidden] { display: none; }
+.see-audio-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  min-height: 66px;
+  padding: 8px;
+  background: #949494;
+}
+.see-audio-controls[hidden] { display: none; }
+.see-audio-controls button {
+  display: grid;
+  width: 44px;
+  height: 44px;
+  flex: 0 0 44px;
+  place-items: center;
+  padding: 9px;
+  border: 0;
+  border-radius: 50%;
+  background: #fff;
+  color: #333;
+  font: 20px Arial, sans-serif;
+  cursor: pointer;
+}
+.see-audio-controls button:hover,
+.see-audio-controls button:focus-visible { background: #39ff14; color: #000; }
+.see-audio-controls button:focus-visible { outline: 3px solid #000; outline-offset: 2px; }
+.see-audio-controls button[aria-pressed="true"] { box-shadow: inset 0 0 0 3px #333; }
+.see-audio-controls svg { display: block; width: 100%; height: 100%; }
+.see-audio-controls output { min-width: 40px; color: #fff; font: 14px "Manrope", Arial, sans-serif; }
+.see-page .see-audio-error { margin: 6px 0 0; color: #a00000; font-size: 13px; }
 .see-sound-reflection { align-items: center; }
 
 .see-outcome-grid { gap: 24px; margin-bottom: 35px; }
@@ -205,7 +238,6 @@
 .see-final-video { max-width: 1100px; margin: 0 auto !important; }
 .see-video-frame { position: relative; width: 100%; aspect-ratio: 16 / 9; background: #111; }
 .see-video-frame iframe { display: block; width: 100%; height: 100%; border: 0; }
-.see-audio-frame { aspect-ratio: 4 / 3; }
 .see-video-poster {
   position: absolute;
   inset: 0;
@@ -238,27 +270,6 @@
 .see-video-poster:hover .see-video-play,
 .see-video-poster:focus-visible .see-video-play { background: #39ff14; color: #000; }
 .see-video-poster:focus-visible { outline: 3px solid #39ff14; outline-offset: -3px; }
-.see-audio-frame.is-ready { aspect-ratio: 1346 / 151; }
-.see-audio-frame .see-video-poster { background: #949494; }
-.see-audio-frame .see-video-play,
-.see-audio-frame .see-video-poster:hover .see-video-play,
-.see-audio-frame .see-video-poster:focus-visible .see-video-play {
-  width: auto;
-  height: 74%;
-  aspect-ratio: 1;
-  padding: 0;
-  border-radius: 50%;
-  background: #fff;
-  font-size: 0;
-}
-.see-audio-frame .see-video-play::after {
-  width: 48%;
-  height: 52%;
-  margin-left: 5%;
-  background: #949494;
-  clip-path: polygon(0 0, 100% 50%, 0 100%);
-  content: "";
-}
 .see-final-video figcaption { text-align: center; }
 
 .see-reflection-top { align-items: center; }
