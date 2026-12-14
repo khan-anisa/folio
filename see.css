@@ -238,6 +238,27 @@
 .see-video-poster:hover .see-video-play,
 .see-video-poster:focus-visible .see-video-play { background: #39ff14; color: #000; }
 .see-video-poster:focus-visible { outline: 3px solid #39ff14; outline-offset: -3px; }
+.see-audio-frame.is-ready { aspect-ratio: 1346 / 151; }
+.see-audio-frame .see-video-poster { background: #949494; }
+.see-audio-frame .see-video-play,
+.see-audio-frame .see-video-poster:hover .see-video-play,
+.see-audio-frame .see-video-poster:focus-visible .see-video-play {
+  width: auto;
+  height: 74%;
+  aspect-ratio: 1;
+  padding: 0;
+  border-radius: 50%;
+  background: #fff;
+  font-size: 0;
+}
+.see-audio-frame .see-video-play::after {
+  width: 48%;
+  height: 52%;
+  margin-left: 5%;
+  background: #949494;
+  clip-path: polygon(0 0, 100% 50%, 0 100%);
+  content: "";
+}
 .see-final-video figcaption { text-align: center; }
 
 .see-reflection-top { align-items: center; }

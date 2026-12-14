@@ -26,12 +26,14 @@ document.querySelectorAll(".see-expandable-image").forEach((link) => {
     }
 
     poster.hidden = false;
+    if (video.classList.contains("see-audio-frame")) video.classList.add("is-ready");
     frame.tabIndex = -1;
     poster.addEventListener("click", () => {
       const url = new URL(frame.src);
       url.searchParams.set("autoplay", "1");
       frame.src = url.toString();
       poster.hidden = true;
+      video.classList.remove("is-ready");
       frame.removeAttribute("tabindex");
       frame.focus();
     });
