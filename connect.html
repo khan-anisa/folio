@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta name="description" content="Connect with Anisa Khan." />
+    <title>Connect — Anisa Khan</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&family=Roboto+Slab:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="case-studies.css?v=case-studies-landing-4" />
+    <link rel="stylesheet" href="connect.css" />
+    <script src="connect.js" defer></script>
+  </head>
+  <body id="top">
+    <header>
+      <nav class="case-study-nav" aria-label="Case study navigation">
+        <div class="case-study-links">
+          <a href="quarter.html">QUARTER</a>
+          <a href="see.html">"SEE" 見える</a>
+          <a href="dandeline.html">DANDELINE</a>
+          <a href="solu.html">SOLÜ</a>
+          <a href="connect.html" aria-current="page">CONNECT</a>
+          <a class="home-link" href="work.html">HOME</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="connect-page">
+      <h1 class="visually-hidden">Connect</h1>
+      <div class="connect-social" aria-label="Contact links">
+        <a href="https://www.linkedin.com/in/khanze" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4.25 6.8H1.1V18h3.15V6.8ZM2.68 5.27c1.02 0 1.84-.83 1.84-1.85a1.84 1.84 0 1 0-3.68 0c0 1.02.82 1.85 1.84 1.85ZM18.9 11.58c0-3.38-1.8-4.95-4.2-4.95a3.63 3.63 0 0 0-3.27 1.8V6.8H8.28V18h3.15v-5.55c0-1.47.28-2.9 2.1-2.9 1.79 0 1.81 1.69 1.81 3V18h3.15l.41-6.42Z" /></svg>
+        </a>
+        <a href="mailto:khanze@gmail.com" aria-label="Email Anisa">
+          <svg viewBox="0 0 20 16" aria-hidden="true"><path d="M2.1 1h15.8c1.16 0 2.1.94 2.1 2.1v9.8c0 1.16-.94 2.1-2.1 2.1H2.1A2.1 2.1 0 0 1 0 12.9V3.1C0 1.94.94 1 2.1 1Zm-.5 2.2 8.4 6.25 8.4-6.25H1.6Zm16.8 9.6V5.2L10 11.4 1.6 5.2v7.6h16.8Z" /></svg>
+        </a>
+      </div>
+
+      <form class="connect-form" action="mailto:khanze@gmail.com" method="post" enctype="text/plain">
+        <label class="visually-hidden" for="connect-name">Your name</label>
+        <input id="connect-name" name="name" type="text" autocomplete="name" placeholder="Your Name..." required />
+        <label class="visually-hidden" for="connect-email">Your email address</label>
+        <input id="connect-email" name="email" type="email" autocomplete="email" placeholder="Your Email Address..." required />
+        <label class="visually-hidden" for="connect-message">Your message</label>
+        <textarea id="connect-message" name="message" placeholder="Your Message..." required></textarea>
+        <button type="submit">Submit</button>
+        <p class="connect-help">Submitting opens your email app so you can send your message.</p>
+      </form>
+    </main>
+
+    <footer class="case-studies-footer">
+      Additional works here: <a href="work.html">Folio</a> + <a href="http://anisa.work">Archive</a>
+    </footer>
+    <a class="connect-back-to-top" href="#top" aria-label="Back to top">↑</a>
+  </body>
+</html>
