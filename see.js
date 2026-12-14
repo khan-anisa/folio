@@ -14,4 +14,26 @@ document.querySelectorAll(".see-expandable-image").forEach((link) => {
     dialogCaption.textContent = caption.textContent;
     imageDialog.showModal();
   });
+
+  document.querySelectorAll(".see-video-frame").forEach((video) => {
+    const frame = video.querySelector("iframe");
+    const poster = video.querySelector(".see-video-poster");
+    const image = poster.querySelector("img");
+
+    if (image) {
+      image.addEventListener("error", () => { image.hidden = true; });
+      if (image.complete && !image.naturalWidth) image.hidden = true;
+    }
+
+    poster.hidden = false;
+    frame.tabIndex = -1;
+    poster.addEventListener("click", () => {
+      const url = new URL(frame.src);
+      url.searchParams.set("autoplay", "1");
+      frame.src = url.toString();
+      poster.hidden = true;
+      frame.removeAttribute("tabindex");
+      frame.focus();
+    });
+  });
 });
