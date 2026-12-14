@@ -11,8 +11,20 @@ body {
 
 .quarter-header {
   position: relative;
-  min-height: 78px;
-  padding: 27px 3.2% 0;
+  min-height: 135px;
+  padding: 58px 3.2% 0;
+}
+
+.quarter-profile {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  display: block;
+  width: 98px;
+  height: 126px;
+  object-fit: cover;
+  object-position: 50% 27%;
+  transform: translateX(-50%);
 }
 
 .quarter-nav {
@@ -40,31 +52,31 @@ body {
 }
 
 .quarter-page {
-  width: min(1380px, 93.6%);
-  margin: 67px auto 0;
+  width: min(1800px, 93.6%);
+  margin: 82px auto 0;
 }
 
-.quarter-intro { max-width: 420px; }
+.quarter-intro { max-width: 440px; }
 
 .quarter-intro h1 {
   margin: 0 0 15px;
-  font-size: 24px;
-  font-weight: 700;
+  font-size: 30px;
+  font-weight: 400;
   line-height: 1.1;
 }
 
 .quarter-subtitle {
   margin: 0;
-  font-size: 22px;
+  font-size: 32px;
   font-weight: 300;
   line-height: 1.23;
 }
 
 .quarter-deck {
-  max-width: 290px;
+  max-width: 420px;
   margin: 26px 0 17px;
   font-family: "Roboto Slab", Georgia, serif;
-  font-size: 10px;
+  font-size: 14px;
   line-height: 1.8;
 }
 
@@ -100,13 +112,13 @@ body {
 .element-water,
 .element-earth,
 .element-fire,
-.element-air { height: clamp(125px, 17.2vw, 220px); }
+.element-air { height: clamp(125px, 17.2vw, 320px); }
 
 .quarter-elements {
   display: grid;
   grid-template-columns: .5fr 1.1fr 1fr .87fr;
   gap: 5px;
-  margin-bottom: 30px;
+  margin: 13px 0 45px;
 }
 
 .quarter-elements > div { overflow: hidden; }
@@ -130,32 +142,32 @@ body {
 .quarter-copy p {
   margin: 0 0 13px;
   font-family: "Roboto Slab", Georgia, serif;
-  font-size: clamp(11px, 1.15vw, 15px);
+  font-size: clamp(11px, 1.15vw, 18px);
   line-height: 1.45;
 }
 
 .quarter-copy h3 {
   margin: 17px 0 12px;
-  font-size: 11px;
+  font-size: clamp(12px, .9vw, 15px);
   font-weight: 700;
 }
 
 .quarter-copy h2 {
   margin: 0 0 16px;
-  font-size: 16px;
+  font-size: clamp(18px, 1.6vw, 27px);
   font-weight: 700;
 }
 
-.section-heading { color: #f07800; }
+.section-heading { color: #d9872d; }
 .process-heading,
-.solution-heading { color: #32c400; }
+.solution-heading { color: #65c832; }
 .problem-section .quarter-copy h3 { margin-top: 16px; }
 .problem-section .quarter-copy .indented-heading { margin-left: 0; }
 
 .quarter-quote {
   align-self: start;
   padding-top: 1px;
-  font-size: clamp(18px, 2.15vw, 27px);
+  font-size: clamp(18px, 2.15vw, 32px);
   font-style: italic;
   font-weight: 300;
   line-height: 1.48;
@@ -173,7 +185,7 @@ body {
 
 .large-quote {
   font-family: "Roboto Condensed", "Arial Narrow", Arial, sans-serif !important;
-  font-size: clamp(17px, 2vw, 25px) !important;
+  font-size: clamp(17px, 2vw, 30px) !important;
   font-style: italic;
   font-weight: 300;
   line-height: 1.55 !important;
@@ -444,12 +456,13 @@ body {
 }
 
 @media (min-width: 1100px) {
-  .quarter-copy h3 { font-size: 13px; }
+  .quarter-copy h3 { font-size: 14px; }
   .quarter-nav a { font-size: 12px; }
 }
 
 @media (max-width: 680px) {
-  .quarter-header { min-height: 90px; padding: 20px 4% 0; }
+  .quarter-header { min-height: 138px; padding: 78px 4% 0; }
+  .quarter-profile { width: 50px; height: 64px; }
   .quarter-nav { width: 100%; gap: 7px 13px; }
   .quarter-nav a { font-size: 9px; }
   .quarter-page { width: 92%; margin-top: 35px; }
