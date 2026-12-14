@@ -42,8 +42,7 @@ document.querySelectorAll(".see-video-frame").forEach((video) => {
 document.querySelectorAll(".see-audio-player").forEach((player) => {
   const audio = player.querySelector("audio");
   const controls = player.querySelector(".see-audio-controls");
-  const play = controls.querySelector('[data-action="play"]');
-  const mute = controls.querySelector('[data-action="mute"]');
+  const toggle = controls.querySelector('[data-action="toggle"]');
   const down = controls.querySelector('[data-action="down"]');
   const up = controls.querySelector('[data-action="up"]');
   const output = controls.querySelector("output");
@@ -51,28 +50,26 @@ document.querySelectorAll(".see-audio-player").forEach((player) => {
   const label = audio.getAttribute("aria-label");
 
   const updatePlayback = () => {
-    play.setAttribute("aria-label", `${audio.paused ? "Play" : "Pause"} ${label}`);
-    play.querySelector("span").textContent = audio.paused ? "▶" : "❚❚";
+    toggle.setAttribute("aria-label", `${audio.paused ? "Play" : "Pause"} ${label}`);
+    toggle.setAttribute("aria-pressed", String(!audio.paused));
   };
   const updateVolume = () => {
-    mute.setAttribute("aria-pressed", String(audio.muted));
-    mute.setAttribute("aria-label", `${audio.muted ? "Unmute" : "Mute"} ${label}`);
-    output.textContent = audio.muted ? "Muted" : `${Math.round(audio.volume * 100)}%`;
+    output.textContent = `${Math.round(audio.volume * 100)}%`;
   };
   const changeVolume = (amount) => {
     audio.volume = Math.max(0, Math.min(1, Math.round((audio.volume + amount) * 10) / 10));
-    audio.muted = false;
   };
 
-  play.addEventListener("click", () => {
+  toggle.addEventListener("click", () => {
     if (!audio.paused) {
       audio.pause();
       return;
     }
     error.hidden = true;
-    audio.play().catch(() => { error.hidden = false; });
+    audio.play().catch((reason) => {
+      if (reason.name !== "AbortError") error.hidden = false;
+    });
   });
-  mute.addEventListener("click", () => { audio.muted = !audio.muted; });
   down.addEventListener("click", () => changeVolume(-0.1));
   up.addEventListener("click", () => changeVolume(0.1));
   audio.addEventListener("play", updatePlayback);
