@@ -270,6 +270,13 @@
 .see-video-poster:hover .see-video-play,
 .see-video-poster:focus-visible .see-video-play { background: #39ff14; color: #000; }
 .see-video-poster:focus-visible { outline: 3px solid #39ff14; outline-offset: -3px; }
+.see-final-video .see-video-play {
+  top: auto;
+  right: 16px;
+  bottom: 16px;
+  left: auto;
+  transform: none;
+}
 .see-final-video figcaption { text-align: center; }
 
 .see-reflection-top { align-items: center; }
