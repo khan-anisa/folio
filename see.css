@@ -151,8 +151,6 @@
 
 .see-media-placeholder--portrait { min-height: 155px; }
 .see-media-placeholder--collage { min-height: 400px; }
-.see-media-placeholder--video { min-height: 220px; background: #999; color: #fff; }
-.see-media-placeholder--audio { min-height: 48px; background: #999; color: #fff; }
 .see-media-placeholder--eyes { min-height: 330px; }
 
 .see-concept-gallery {
@@ -207,6 +205,7 @@
 .see-final-video { max-width: 1100px; margin: 0 auto !important; }
 .see-video-frame { width: 100%; aspect-ratio: 16 / 9; background: #111; }
 .see-video-frame iframe { display: block; width: 100%; height: 100%; border: 0; }
+.see-audio-frame { aspect-ratio: 4 / 3; }
 .see-final-video figcaption { text-align: center; }
 
 .see-reflection-top { align-items: center; }
